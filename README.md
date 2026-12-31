@@ -1,10 +1,14 @@
 # Stone & Terrain Studio
 
+## [Open the live 3D editor](https://benitodilorenzo.github.io/StoneTerrainStudio/)
+
+Start with the Reedbank cottage or choose **Clear** to build from scratch. No installation or sign-in required.
+
 Build a thatched cottage, draw a stone wall along a slope, or carve a sea arch from a sketch. Stone & Terrain Studio is a local 3D editor for procedural rocks, terrain and historic structures. Save your scene as editable JSON, including object placement and brush strokes.
 
-![Editable site with a cottage, boulders and a well](vorschau/editor.jpg)
+[![Open the editor with a cottage, boulders and a well](vorschau/editor.jpg)](https://benitodilorenzo.github.io/StoneTerrainStudio/)
 
-## Open the editor
+## Run locally
 
 **Web build** — Run `npm ci` and `npm run build:web`. Serve `dist/` over HTTPS or localhost. This version loads materials as needed. The 3D tools, example scenes and gallery are included. Scene files stay in the browser until you save them locally.
 
