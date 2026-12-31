@@ -1,0 +1,76 @@
+<style>
+:root{color-scheme:dark;--brass:#dfc491;--muted:#aab7ac;--line:#36423b}*{box-sizing:border-box}
+body{margin:0;color:#e8e8d9;background:#101815;font:14px/1.42 'Segoe UI',sans-serif;display:grid;grid-template-columns:minmax(0,1fr) 346px;grid-template-rows:66px minmax(0,1fr);height:100dvh;overflow:hidden}
+header{color:#e8e8d9;display:flex;align-items:center;gap:4vw;padding:0 24px;grid-column:1/-1;background:#121b18;border-bottom:1px solid var(--line)}
+header strong{display:flex;align-items:center;gap:11px;font:18px Georgia;letter-spacing:1px;color:#e9dfc4}
+header svg{stroke:var(--brass);width:36px;height:36px}
+nav{display:flex;gap:20px;align-items:stretch;height:100%}
+button,select,input{font:inherit;color:inherit;background:#25312b;border:1px solid #ffffff20;border-radius:5px;padding:8px 11px;cursor:pointer}
+nav button{background:none;border:none;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);font-weight:500;white-space:nowrap}
+button:is(:hover,:focus-visible),select:hover{border-color:var(--brass);color:#fff3dc}
+nav button[aria-pressed=true]{border-bottom-color:var(--brass);color:#f3d9a8}
+header>button{margin-left:auto;background:transparent;font-size:13px}
+main{position:relative;min-width:0;min-height:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 42% 38%,#555947,#1c2925 72%,#151f1d)}
+main.shore:after{background:none;box-shadow:none}main.shore .overlay,main.shore .foot{text-shadow:0 1px 5px #030607,0 1px 14px #131c22}main canvas{display:block;touch-action:none;width:100%;height:100%}
+main:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 130px #101a1738;pointer-events:none;background:linear-gradient(#050e0d70,transparent 21%,transparent 86%,#08120f93)}
+.overlay,footer{z-index:2;display:flex;align-items:center;position:absolute;left:28px;right:28px;justify-content:space-between;gap:8px;pointer-events:none;text-shadow:0 1px 5px #0e120d}
+.overlay{top:26px;align-items:start}footer{bottom:22px;font-size:12px}
+h1,h2{font:400 28px Georgia,serif;margin:5px 0 4px}h1{font-size:clamp(22px,2.2vw,38px)}h2{font-size:26px}
+small,.section{font:bold 11.5px 'Segoe UI',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.overlay small{color:#ffe8b6}.toolbar{display:flex;gap:5px;pointer-events:auto;font-size:13px}
+.toolbar button,#meter{background:#121c19d9;padding:7px 10px;border-radius:5px}#meter{font-variant-numeric:tabular-nums}
+aside{background:#171f1c;min-height:0;overflow:auto;padding:21px 23px 15px;border-left:1px solid var(--line);scrollbar-width:thin}
+label{display:block;font-size:13px;color:#bbc8be;margin-top:11px}
+output{color:#f0e2c6;float:right;font-variant-numeric:tabular-nums}
+input[type=range]{display:block;accent-color:var(--brass);width:100%;height:12px;padding:0;margin:6px 0 0}
+input[type=number],select{width:100%;margin-top:5px;color:#f1eee0;height:35px}
+.row{display:flex;align-items:end;gap:7px}.row>*{flex:1;min-width:0}
+.section{display:block;border-top:1px solid var(--line);padding-top:14px;margin:17px 0 6px}
+#tools button,#paint button,.row button{font-size:12px}.row button{height:35px;padding:5px}
+button.on,button[aria-pressed=true]:not(nav button){background:#354038;color:#f4d294;border-color:var(--brass)}
+#tools{margin-top:9px}#board{width:100%;height:172px;display:block;touch-action:none;cursor:crosshair;margin:6px 0;background-color:#111a17;background-image:linear-gradient(#95a78414 1px,transparent 1px),linear-gradient(90deg,#95a78414 1px,transparent 1px);background-size:21px 21px;border-radius:4px;border:1px solid #445049}
+#paint{margin:8px 0}
+#tips,#notice{color:#a6b6ac;font-size:12px;line-height:1.55;margin-top:8px}
+#notice{color:#ceceba}
+#lodRead{position:absolute;left:28px;bottom:65px;background:#121c19d9;color:#e5ca93;font-size:12px;padding:5px 10px;border-radius:4px;z-index:2;pointer-events:none}.focus #lodRead{display:none}#plot{width:100%;height:auto;margin:9px 0 2px;display:block;touch-action:none;cursor:crosshair;border:1px solid #41524a;border-radius:4px}#trace{position:absolute;inset:0;cursor:crosshair;z-index:2;background:#09141259;touch-action:none}
+#planMsg{font-size:12px;color:#dabf92;min-height:32px;margin:6px 0 0}
+#sketch select{font-size:12px}#jointBar{display:flex;gap:4px;align-items:center;margin-bottom:12px}#jointBar select{flex:1;min-width:49px}#jointBar button{padding:7px 6px;font-size:12px;min-width:0}#sketch .row{margin-top:5px}
+#state{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);border-radius:8px;background:#17231fee;padding:11px 22px;z-index:3;max-width:90%;pointer-events:none}
+#save{background:var(--brass);color:#17211e;font-weight:600}
+[hidden]{display:none!important}.focus{grid-template-columns:1fr;grid-template-rows:1fr}.focus header,.focus aside,.focus footer,.focus .overlay>div:first-child,.focus .toolbar button:not(#full){display:none}
+@media(max-width:1100px){header{gap:15px}nav{gap:6px}aside{padding:16px}body{grid-template-columns:minmax(0,1fr) 296px}footer span+span{display:none}.overlay{display:grid;gap:10px}}
+@media(max-width:780px){header{overflow-x:auto;padding:0 9px}header strong{display:none}header>button{white-space:nowrap}body{display:grid;height:auto;grid-template-columns:1fr;grid-template-rows:54px 58dvh auto;overflow:auto}aside{overflow:visible}.overlay{top:12px;left:12px}footer{left:12px;bottom:10px}.focus{height:100dvh}}
+</style>
+<header><strong><svg viewBox="0 0 40 40" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M2 32 13 11l6 9L25 6l13 26H2Zm10 0 7-12m-2 12 8-18 6 13-6-4-4 9M6 36h27"/></svg>Anderswelt</strong>
+<nav><button data-tab="wall">Masonry</button><button data-tab="cliff">Steep slopes</button><button data-tab="ground">Ground</button><button data-tab="draw">Freeform</button><button id="openSite" title="Edit several buildings on one site">Site</button></nav>
+<button id="back">Single rocks ↗</button></header>
+<main id="lab"><div class="overlay"><div><small id="meta">WORLD TREE</small><h1 id="heading">Landscape lab</h1></div>
+<div class="toolbar"><button id="whole">Overview</button><button id="detail">Detail</button><button id="eye">Eye level</button><button id="full">Full screen</button></div></div>
+<canvas id="trace" aria-label="Draw a plan in the scene" hidden></canvas><span id="lodRead" hidden></span><footer><span id="meter"></span><span id="gesture">Drag · Orbit &nbsp; / &nbsp; Scroll · Zoom &nbsp; / &nbsp; Double-click · Focus</span></footer><div id="state" role="status">Loading materials …</div></main>
+<aside><small>SHAPE &nbsp;/&nbsp; MATERIAL</small><h2 id="family"></h2>
+<div id="selectors"></div>
+<div id="sketch" hidden>
+<label for="inspectJoint">Inspect corner bond</label><div class="row" id="jointBar"><select id="inspectJoint" aria-label="Select corner"></select><button id="outside" title="Inspect outer corner">Outside</button><button id="inside" title="Reverse view">Inside</button><button id="over" title="Inspect wall top">Top</button></div>
+ <div class="row"><label>Structure<select id="outline"><option value="house">House</option><option value="wall">Wall run</option></select></label>
+ <label>Roof<select id="roof"><option value="auto">Auto</option><option value="gable">Gable roof</option><option value="hip">Pyramid roof</option><option value="flat">Flat roof</option><option value="none">Open</option></select></label></div>
+ <label>Drawing tool<select id="sketchTool"><option value="corner">Move corner</option><option value="draw">Draw new outline</option><option value="top">Drag corner height</option><option value="door">Place door</option><option value="window">Place window</option><option value="arch">Place arch</option><option value="round">Place round window</option><option value="delete">Remove opening</option></select></label>
+ <canvas id="plot" width="600" height="385" aria-label="Plan in meters"></canvas>
+ <div class="row"><button id="inView">Draw in 3D</button><button id="planUndo">Back</button><button id="planSave">Plan ↓</button></div>
+ <div class="row"><button id="planHouse">Sample house</button><button id="planWall">Sample wall</button></div>
+ <div id="planMsg" role="status"></div>
+</div>
+<div id="tools" hidden>
+<div class="row"><button data-side="0">Front</button><button data-side="1">Right</button><button data-side="2">Top</button></div>
+<canvas id="board" width="300" height="185" aria-label="Draw rock outline"></canvas>
+<div class="row"><button data-pen="area">Outline</button><button data-pen="add">Pen</button><button data-pen="erase">Eraser</button></div>
+<div class="row" style="margin-top:6px"><button id="mask">Image mask</button><button id="undo">Undo</button><button id="empty">Clear</button></div>
+<label><input type="checkbox" id="negative"> Dark shape on a light background</label>
+<input type="file" id="picture" accept="image/png,image/webp,image/jpeg" hidden>
+</div>
+<div id="paint" hidden><label>Tool<select id="action"><option value="camera">Orbit camera</option><option value="foot">Place footprint</option><option value="press">Indent</option><option value="lift">Raise</option><option value="wet">Moisten</option></select></label>
+<div class="row" style="margin-top:7px"><button id="trail">Make trail</button><button id="reset">Clear tracks</button></div></div>
+<label id="levelField" hidden>Inspect levels of detail<select id="detailLevel"><option value="-1">Auto per section</option><option value="0">L0 · Full resolution</option><option value="1">L1 · Near</option><option value="2">L2 · Medium</option><option value="3">L3 · Far</option><option id="atlasOption" value="-2" hidden>Impostor · 144 views</option></select></label>
+<div id="bakeRow" hidden><div class="row"><button id="farView">Far</button><button id="bake">144 views</button><button id="takeAtlas">Load ZIP</button></div><input hidden type="file" id="atlasFile" accept=".zip"><div id="poseInfo" style="color:#dacaab;font-size:12px;line-height:1.55;margin:.42em 0"></div></div><div id="tips"></div><div id="sliders"></div>
+<div class="section">Output</div>
+<div class="row"><button id="save">Recipe ↓</button><button id="read">Load</button><button id="obj">3D · OBJ ↓</button></div>
+<input type="file" id="source" accept=".json" hidden><div id="notice"></div></aside>

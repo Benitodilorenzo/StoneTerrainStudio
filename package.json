@@ -1,0 +1,26 @@
+{
+  "name": "felslabor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local 3D editor for natural terrain, rocks and historic buildings",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node pruefen.mjs",
+    "test:ui": "node werkstatt-test.mjs",
+    "cli": "node werkzeug.mjs",
+    "stage": "node paket.mjs --source",
+    "release": "node paket.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0"
+  }
+}

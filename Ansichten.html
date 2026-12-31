@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rock comparison · Felslabor</title>
+<style>
+:root{color-scheme:dark;--leaf:#131a17;--hair:#334038;--moss:#24342a;--text:#f2efe5;--dim:#b3beb5;--gold:#e5c595;--sky:#a5bba4}*{box-sizing:border-box}
+body{margin:0 auto;background:#101613;font:15px/1.49 system-ui,sans-serif;color:var(--text);max-width:1730px;padding:0 clamp(16px,3vw,54px) 25px}
+a{color:inherit;text-decoration:none}
+button{color:inherit;border:0;background:transparent;cursor:pointer;font:inherit;padding:0}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #e8c484;outline-offset:3px}
+header,nav,footer,.row,.switch,.id,.labels,.section,.index,.bar,.turn,.metric{display:flex;align-items:center}
+header,nav,.row,.bar,footer,.index{justify-content:space-between}
+header{height:65px;border-bottom:1px solid var(--hair)}
+.id{gap:12px;font-size:12px;font-weight:650;letter-spacing:.18em;text-transform:uppercase}
+.id span{font-size:11px;color:var(--gold);border-left:1px solid #4e574c;padding-left:13px;font-weight:550}
+.id svg{width:37px;stroke:var(--gold);stroke-width:1.55;fill:none;stroke-linejoin:round;stroke-linecap:round}
+header .row{gap:22px;font-size:13px;color:var(--dim)}
+header a:hover,.info a:hover,footer a:hover{color:var(--gold)}
+nav{gap:16px;justify-content:flex-start;border-bottom:1px solid var(--hair);margin:0 0 23px}
+nav button{font-size:14px;padding:15px 4px 13px;color:var(--dim);border-bottom:2px solid transparent;white-space:nowrap;font-weight:530}
+nav span{font-size:11px;margin-left:7px;letter-spacing:.04em;color:#94a597}
+nav button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+nav button:hover{color:#fff}
+nav small{margin-left:auto;color:#a6b0a7}
+main{display:grid;grid-template-columns:clamp(218px,19vw,292px) 1fr;gap:clamp(20px,2.4vw,36px);align-items:start}
+aside,article{min-width:0}
+aside .index{height:42px}
+.index .num,.label{font-size:10px;font-weight:620;letter-spacing:.14em;text-transform:uppercase;color:#acbcae}
+.turn{gap:6px}
+.turn button,.bttn{display:grid;place-items:center;width:34px;height:32px;border:1px solid #3b483f;border-radius:4px;font-size:18px}
+.turn button:hover,.bttn:hover{background:#2b3a31;color:var(--gold)}
+#list{margin:12px 0 0 0;max-height:calc(100vh - 211px);overflow:auto;scrollbar-color:#405245 transparent;scrollbar-width:thin;padding-right:3px;padding-bottom:3px}
+#list a{display:flex;min-width:0;gap:12px;align-items:center;padding:8px 8px;line-height:1.28;border:1px solid transparent;border-radius:6px;color:#c7d1c6;font-size:13px}
+#list a:hover{background:#1b251e}
+#list a[aria-current=true]{background:var(--moss);border-color:#4d604e;color:var(--text);font-weight:550}
+#list img{display:block;width:clamp(64px,5.7vw,87px);height:auto;aspect-ratio:1.663;object-fit:cover;border-radius:3px}
+h1{font:normal clamp(27px,2.5vw,41px)/1.07 Georgia,serif;letter-spacing:-.025em;margin:0}
+.bar{min-height:42px;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.switch{border-radius:5px;border:1px solid #475249;overflow:hidden;font-size:13px}
+.switch button{padding:7px 13px;color:#cfd9d0}
+.switch button:hover{background:#24372c}
+.switch button[aria-pressed=true]{background:#e2c89d;color:#1c241e;font-weight:630}
+.switch button+button{border-left:1px solid #475249}
+#single{font-size:12px;color:#d4be9e}
+.frame{position:relative;display:grid;place-items:center;width:100%;background:#0b0f0d;isolation:isolate;border-radius:5px;overflow:hidden}
+#stage{--cut:45%;position:relative;width:min(100%,max(620px,calc((100vh - 355px) * 1.663)));aspect-ratio:1344 / 808;overflow:hidden}
+#stage img{position:absolute;width:100%;height:100%;top:0;left:0;pointer-events:none;user-select:none;object-fit:contain}
+#stage.split #old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.shutter{position:absolute;inset:0;cursor:ew-resize}
+#cut{position:absolute;margin:0;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.mark{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:#fff3dd;box-shadow:0 0 7px #17170f78;pointer-events:none}
+.mark span{position:absolute;top:50%;border:1px solid #fbe0b9;transform:translate(-50%,-50%);border-radius:50%;background:#1a231fe8;width:40px;height:40px;display:grid;place-items:center;font-size:21px;color:#fae3c3}
+#cut:focus-visible+.mark span{outline:2px solid #fff;outline-offset:3px}
+.labels{position:absolute;inset:14px 14px auto;pointer-events:none;justify-content:space-between}
+.labels span{font-size:11px;background:#111713d9;padding:5px 11px;border-radius:3px;color:#fff4e1;letter-spacing:.05em}
+#newtag{margin-left:auto}
+.bttn{position:absolute;right:13px;bottom:13px;background:#141d17be;border-color:#eeeeee5e;width:36px;height:34px;cursor:zoom-in}
+.bttn svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.6}
+.frame:fullscreen #stage{width:min(100vw,166.33vh)}
+.frame:fullscreen .bttn{cursor:zoom-out}
+.frame:fullscreen{background:#060a08}
+.info{margin-top:16px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.info p{font-size:clamp(14px,1vw,17px);max-width:69ch;color:#dbdfd7;margin:0}
+#open{background:#e4c69a;color:#14251a;border-radius:4px;white-space:nowrap;display:block;font-weight:620;font-size:14px;padding:11px 16px}
+#open:hover{background:#fae0b7;color:#14251a}
+.metric{margin-top:17px;border-block:1px solid var(--hair);padding:11px 0;gap:clamp(18px,2.2vw,40px);font-size:13px;flex-wrap:wrap;color:var(--dim);font-variant-numeric:tabular-nums}
+.metric b{color:#f2eedf;font-weight:540;margin-left:7px}
+.metric a{margin-left:auto;color:#d9bd90}
+.metric a:hover{text-decoration:underline}
+footer{margin-top:17px;font-size:12px;color:#a0aea2;gap:22px}
+footer p{max-width:110ch;margin:0}footer a{white-space:nowrap;color:#c8d6ca}
+@media(min-width:1650px){#stage{width:100%}}
+@media(max-width:1020px){header{height:57px}main{grid-template-columns:1fr}aside{grid-row:2}#list{display:flex;overflow-x:auto;margin-top:6px}#list a{flex:0 0 148px;display:block}#list img{width:100%;margin-bottom:6px}aside .index{height:32px}#stage{width:100%}nav{margin-bottom:18px}nav small{display:none}.bar{min-height:36px}}
+@media(max-width:650px){body{padding:0 14px 26px}.id{gap:8px;font-size:11px;letter-spacing:.14em}.id span{font-size:9px;padding-left:8px}.id svg{width:27px}header .row a:nth-child(2){display:none}header .row{font-size:12px}nav{gap:0;justify-content:space-between;margin-bottom:16px}nav button{font-size:12px;padding:12px 0 9px}nav span{display:none}.bar{gap:10px;margin-bottom:10px}.bar h1{width:100%;font-size:27px}.switch{width:100%}.switch button{flex:1;padding:6px 8px;font-size:12px}.labels{inset:7px 7px auto}.labels span{font-size:10px;padding:3px 6px}.info{flex-direction:column;gap:11px;margin-top:12px}.info p{font-size:14px}#open{font-size:13px;padding:9px 13px}.metric{font-size:12px;gap:5px 12px;display:grid;grid-template-columns:auto auto;justify-content:space-between}.metric b{display:block;margin-left:0}.metric a{margin:0}footer{display:block;margin-top:20px}footer p{margin-bottom:14px}.bttn{right:7px;bottom:7px;width:30px;height:29px}.mark span{width:32px;height:32px}}
+</style></head>
+<body>
+<header><div class="id"><svg aria-hidden="true" viewBox="0 0 46 28"><path d="M2 25 14 8l5 4 7-10 18 23ZM9 25 26 2l-5 15 7-4 8 12M14 8l-1 6 4-2"/></svg>Anderswelt <span>Felslabor</span></div>
+<div class="row"><a href="Studien.html">All studies ↗</a><a href="Bauplan.md">Guide ↗</a></div></header>
+<nav aria-label="Subject"><small id="hint"></small></nav>
+<main>
+<aside>
+<div class="index"><span class="num" id="nr"></span><div class="turn"><button id="prev" title="Previous view (←)" aria-label="Previous view">←</button><button id="next" title="Next view (→)" aria-label="Next view">→</button></div></div>
+<div id="list"></div></aside>
+<article>
+<div class="bar"><h1 id="title" aria-live="polite"></h1><div id="modes" class="switch" aria-label="Version"><button data-mode="before">Before</button><button data-mode="split">Compare</button><button data-mode="after">Now</button></div><div id="single" hidden>Additional view · Current version</div></div>
+<div class="frame" id="frame">
+ <div id="stage">
+  <img id="new" alt=""><img id="old" alt="">
+  <div id="shutter" class="shutter"><input id="cut" type="range" min="0" max="100" step="0.1" value="45" aria-label="Width of earlier image"><i class="mark"><span>↔</span></i></div>
+  <div class="labels"><span id="oldtag">Before</span><span id="newtag">Now</span></div>
+ </div>
+ <button aria-label="Full screen" title="Full screen" class="bttn" id="full"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</div>
+<div class="info"><p id="description"></p><a id="open">Open in lab &nbsp; ↗</a></div>
+<div class="metric"><span>Model · Triangles<b id="model"></b></span><span>Scene · Triangles<b id="scene"></b></span><span>Camera Y<b id="eye"></b></span><a id="jpeg">Open image ↗</a></div>
+</article>
+</main>
+<footer><p>WebGPU captures at 1,344 × 808 pixels. Arrows mark changes from the earlier version. Scene counts include ground and vegetation. Structural changes such as open gables affect the totals.</p><a href="Bauwerk.html">Draw a plan ↗</a></footer>
+<script>
+const views=[{"group":"Masonry","id":"Giebelhaus","title":"Longhouse","text":"The stone gables are open to the sky. Long corner stones alternate direction in each course.","href":"Felslabor.html?studie=plan&profil=langhaus&cam=-7,1.73,11.72,0,2.04,0.43#wall","old":[9378,21687],"now":[8662,22361],"h":1.73},{"group":"Masonry","id":"Hausfeld","title":"Fieldstone house","text":"Small repairs fill gaps between large fieldstones. The base course stops at the door.","href":"Felslabor.html?studie=plan&profil=feldhaus&cam=6.65,2.4,11.9,0.16,1.87,0.22#wall","old":[6668,19969],"now":[6992,21338],"h":2.4},{"group":"Masonry","id":"Hausnah","title":"Window sill","text":"Dressed stones support the lintel. Larger stones project below the sill.","href":"Felslabor.html?studie=plan&profil=feldhaus&cam=2.65,1.51,4.23,1.49,1.28,2.98#wall","old":[18570,31871],"now":[22030,36376],"h":1.51},{"group":"Masonry","id":"Schieferhof","title":"Coastal farmhouse","text":"Thin slabs, low openings and broad gable ends form a single load-bearing shell.","href":"Felslabor.html?studie=plan&profil=kuestenhof&cam=-7.96,2.6,12.2,0,1.59,0.48#wall","old":[9380,21507],"now":[8486,21953],"h":2.6},{"group":"Masonry","id":"Kalkbau","title":"Limestone house","text":"Thin limestone courses and pale weathering frame the arched doorway.","href":"Felslabor.html?studie=plan&profil=kalkhof&cam=-6.3,1.68,13.4,0,2.63,0.37#wall","old":[9890,22368],"now":[9974,23474],"h":1.68},{"group":"Masonry","id":"Fassade","title":"Garden facade","text":"Both ends of this freestanding wall reveal its thickness.","href":"Felslabor.html?studie=house&cam=3.59,1.55,5.63,0.28,1.27,0.1#wall","old":[5678,27366],"now":[5562,26033],"h":1.55},{"group":"Masonry","id":"Fugen","title":"Rubble masonry in raking light","text":"Look into the recesses to compare the modeled relief with the fine grain of the material.","href":"Felslabor.html?studie=house&cam=1.59,1.45,1.74,1.12,1.5,0.25#wall","old":[21962,43650],"now":[20578,41049],"h":1.45},{"group":"Masonry","id":"Mauer","title":"Pasture wall","text":"Sloping capstones and varied footing stones follow each bend in the wall.","href":"Felslabor.html?studie=plan&profil=hofmauer&cam=-5.15,1.15,4.93,-0.81,0.87,1.06#wall","old":[4824,16384],"now":[6634,18896],"h":1.15},{"group":"Masonry","id":"Kante","title":"Capstones","text":"Damp streaks run beneath the coping. Lichen grows along the edges.","href":"Felslabor.html?studie=plan&profil=hofmauer&cam=-1.88,1.43,2.84,-0.93,1.04,1.56#wall","old":[12252,23812],"now":[14198,26460],"h":1.43},{"group":"Masonry","id":"Bogen","title":"Mountain gate","text":"The broken wall preserves the full span of the arch and the masonry above the keystone.","href":"Felslabor.html?studie=plan&profil=bergtor&cam=-4.67,1.49,8.94,0.1,1.68,0.78#wall","old":[4416,16152],"now":[7702,20618],"h":1.49},{"group":"Masonry","id":"Ruine","title":"Woodland oculus","text":"Wedge-shaped stones frame the round window. Moisture near the ground encourages moss.","href":"Felslabor.html?studie=ruin&cam=-3.4,1.54,8.8,-0.14,1.87,0#wall","old":[3074,130538],"now":[4726,81762],"h":1.54},{"group":"Corners","id":"Ecklinks","title":"Longhouse · Outer corner","text":"One stone ties both walls together. Its faces project beyond the recessed wall surface.","href":"Felslabor.html?studie=plan&profil=langhaus&cam=-5.65,1.6,4.35,-4.12,1.46,2.87#wall","now":[18430,32129],"h":1.6},{"group":"Corners","id":"Eckvorn","title":"Longhouse · Window side","text":"The gap between the window and the corner limits the length of the corner stones.","href":"Felslabor.html?studie=plan&profil=langhaus&cam=-3.4,1.52,4.65,-4.05,1.57,2.82#wall","now":[22210,35909],"h":1.52},{"group":"Corners","id":"Eckoben","title":"Longhouse · Wall top","text":"The gable rises behind the corner stone where the walls meet.","href":"Felslabor.html?studie=plan&profil=langhaus&cam=-5.19,4.85,3.8,-3.87,2.59,2.32#wall","now":[22300,35999],"h":4.85},{"group":"Corners","id":"Eckinnen","title":"Longhouse · Interior","text":"The reverse view shows where the window reveal meets the inside face of the wall.","href":"Felslabor.html?studie=plan&profil=langhaus&cam=-2,1.9,1.42,-3.78,1.69,2.43#wall","now":[31160,44859],"h":1.9},{"group":"Corners","id":"Quader","title":"Fieldstone house · Corner bond","text":"Side light picks out the long and short faces of the corner stones.","href":"Felslabor.html?studie=plan&profil=feldhaus&cam=5.69,1.76,4.2,4.01,1.56,2.78#wall","now":[17072,31418],"h":1.76},{"group":"Corners","id":"Innenhof","title":"Fieldstone house · Interior","text":"The opening passes through the full thickness of the wall.","href":"Felslabor.html?studie=plan&profil=feldhaus&cam=0.51,2.54,0.21,2.67,1.46,2.6#wall","now":[41028,55374],"h":2.54},{"group":"Corners","id":"Keil","title":"Mountain gate · Keystone","text":"The keystone and the wedges stay in place at every local level of detail.","href":"Felslabor.html?studie=plan&profil=bergtor&cam=-1.43,2.86,3.26,-0.81,2.22,1.61#wall","now":[25666,38582],"h":2.86},{"group":"Corners","id":"Innenwinkel","title":"Spring courtyard · Plan","text":"Six corners, a setback and changing wall heights enclose an irregular courtyard.","href":"Felslabor.html?studie=plan&profil=quellhof&cam=6.5,4.35,12.77,-0.42,1.26,0.58#wall","now":[11322,25889],"h":4.35},{"group":"Corners","id":"Bruch","title":"Spring courtyard · Passage","text":"The courses above the passage remain intact. The side wall ends in a ragged break.","href":"Felslabor.html?studie=plan&profil=quellhof&cam=-0.05,1.36,5.51,-1.45,1.79,1.38#wall","now":[25822,40389],"h":1.36},{"group":"Steep slopes","id":"Wand","title":"Damp gorge","text":"An overhang cuts across steep fractures. Plants grow on sheltered ledges.","href":"Felslabor.html?studie=gorge&cam=-6.85,1.8,14.4,1.09,4.95,1.4#cliff","old":[30812,101494],"now":[16100,46019],"h":1.8},{"group":"Steep slopes","id":"Steilhang","title":"Dipping strata","text":"The slate beds slope together. Thinner layers recede farther into the cliff.","href":"Felslabor.html?studie=escarpment&cam=5,3.4,19,0,4,0.4#cliff","now":[16627,28138],"h":3.4},{"group":"Coasts","id":"Kap","title":"Gneiss headland","text":"Each stretch of coast has its own level of detail. Backlighting outlines offshore rocks and headlands.","href":"Felslabor.html?studie=coast&profil=riss&cam=-87.91,46.84,64.63,33,28,2#cliff","old":[35195,40865],"now":[40552,49046],"h":46.84},{"group":"Coasts","id":"Brandung","title":"Gneiss · Waterline","text":"Foam follows the intersection of the rock face and the mean water level.","href":"Felslabor.html?studie=coast&profil=riss&cam=-19,7.37,60.89,1.51,15.4,4.3#cliff","old":[36301,50463],"now":[44532,61518],"h":7.37},{"group":"Coasts","id":"Basalt","title":"Basalt columns","text":"Groups of columns share a local tilt but break at different heights.","href":"Felslabor.html?studie=coast&profil=saulen&cam=-44,17.4,41,15,11.5,4#cliff","old":[39545,46877],"now":[43900,51528],"h":17.4},{"group":"Coasts","id":"Kreide","title":"Chalk coast","text":"Narrow gullies cut through broad white faces below the turf.","href":"Felslabor.html?studie=coast&profil=kreide&cam=-89,69.2,81,58,30,4.01#cliff","old":[18561,21847],"now":[21238,24522],"h":69.2},{"group":"Coasts","id":"Abbruch","title":"Slate beds","text":"Fractures cut across the bedding. Side light reveals alternating shelves and recesses.","href":"Felslabor.html?studie=coast&profil=baenke&cam=-105,47.9,95.3,35.8,35,3.8#cliff","old":[21292,25176],"now":[27618,31796],"h":47.9},{"group":"Coasts","id":"Nadeln","title":"Sandstone pillars","text":"Vertical cracks separate pillars from the coast. The sea stacks widen at the base.","href":"Felslabor.html?studie=coast&profil=nadeln&cam=-75,45.9,74.3,40,31,3.8#cliff","old":[37301,44649],"now":[39280,49456],"h":45.9},{"group":"Coasts","id":"Karst","title":"Overgrown karst","text":"Runoff channels and overgrown ledges lead from the trees to pale rock washed by waves.","href":"Felslabor.html?studie=coast&profil=karst&cam=-53,27.5,69.3,55,38,5.75#cliff","old":[33719,43815],"now":[39126,53534],"h":27.5}]
+const by=id=>document.getElementById(id)
+const locale=new Intl.NumberFormat('en-US')
+const path=(v,old=false)=>'bilder/'+(old?'Vorher/':'Nachher/')+v.id+'.jpg'
+let current,mode='split',lastGroup
+function select(i){
+ const id=views[(i+views.length)%views.length].id
+ if(location.hash!=='#'+id)location.hash=id
+ render()
+}
+function rotate(n){const k=views.findIndex(v=>'#'+v.id===location.hash);select((k<0?views.indexOf(current):k)+n)}
+const count=views.filter(v=>v.old).length
+by('hint').textContent=count+' comparisons · '+(views.length-count)+' additional views'
+for(const group of new Set(views.map(v=>v.group))){
+ const el=document.createElement('button')
+ el.dataset.group=group
+ el.innerHTML=group+'<span>'+views.filter(v=>v.group===group).length+'</span>'
+ el.onclick=()=>select(views.findIndex(v=>v.group===group))
+ by('hint').before(el)
+}
+function split(){
+ by('stage').style.setProperty('--cut',by('cut').value+'%')
+ const n=by('cut').valueAsNumber
+ by('newtag').style.visibility=n>82?'hidden':'visible'
+ by('oldtag').style.visibility=n<18?'hidden':'visible'
+ by('cut').setAttribute('aria-valuetext',Math.round(n)+' % before')
+}
+function display(){
+ const has=!!current.old,compare=has&&mode==='split',before=has&&mode==='before'
+ by('modes').hidden=!has
+ by('single').hidden=has
+ by('old').hidden=!(compare||before)
+ by('stage').classList.toggle('split',compare)
+ by('new').hidden=before
+ by('shutter').hidden=by('oldtag').hidden=by('newtag').hidden=!compare
+ for(const el of document.querySelectorAll('[data-mode]'))el.setAttribute('aria-pressed',el.dataset.mode===mode)
+ by('jpeg').href=path(current,before)
+ by('jpeg').textContent=before?'Open before image ↗':'Current image ↗'
+ for(const [i,id] of ['model','scene'].entries()){
+  const fmt=a=>locale.format(a[i])
+  by(id).textContent=compare?fmt(current.old)+' → '+fmt(current.now):fmt(before?current.old:current.now)
+ }
+ split()
+}
+function render(){
+ const entry=views.find(v=>'#'+v.id===location.hash)||views[0]
+ current=entry
+ const items=views.filter(v=>v.group===entry.group)
+ document.title=entry.title+' · Felslabor'
+ by('nr').textContent='View '+String(views.indexOf(entry)+1).padStart(2,'0')+' / '+views.length
+ if(lastGroup!==entry.group){
+  by('list').replaceChildren()
+  lastGroup=entry.group
+  for(const el of document.querySelectorAll('[data-group]'))el.setAttribute('aria-pressed',el.dataset.group===lastGroup)
+  for(const v of items){
+   const el=document.createElement('a')
+   el.href='#'+v.id
+   const thumb=document.createElement('img');thumb.src=path(v);thumb.alt=''
+   el.append(thumb,document.createTextNode(v.title))
+   by('list').append(el)
+  }
+ }
+ for(const el of by('list').children){
+  const active=el.hash==='#'+entry.id
+  el.setAttribute('aria-current',active)
+  if(active){
+   const a=el.getBoundingClientRect(),b=by('list').getBoundingClientRect()
+   if(a.bottom>b.bottom)by('list').scrollTop+=a.bottom-b.bottom+7
+   if(a.top<b.top)by('list').scrollTop-=b.top-a.top+4
+   if(a.right>b.right)by('list').scrollLeft+=a.right-b.right+4
+   if(a.left<b.left)by('list').scrollLeft-=b.left-a.left+4
+  }
+ }
+ by('title').textContent=entry.title
+ by('description').textContent=entry.text
+ by('new').src=path(entry)
+ by('new').alt=entry.title+' – current version'
+ if(entry.old){by('old').src=path(entry,true);by('old').alt=entry.title+' – earlier version'}
+ else by('old').removeAttribute('src')
+ by('eye').textContent=entry.h.toLocaleString('en-US',{minimumFractionDigits:2})+' m'
+ by('open').href=entry.href
+ display()
+}
+by('cut').oninput=split
+for(const el of document.querySelectorAll('[data-mode]'))el.onclick=()=>{
+ mode=el.dataset.mode
+ if(mode==='split'&&[0,100].includes(+by('cut').value))by('cut').value=45
+ display()
+}
+by('prev').onclick=()=>rotate(-1)
+by('next').onclick=()=>rotate(1)
+by('full').hidden=!document.fullscreenEnabled
+by('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():by('frame').requestFullscreen()
+window.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.target===by('cut')&&!by('shutter').hidden)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();rotate(e.key==='ArrowLeft'?-1:1)}
+})
+window.addEventListener('hashchange',()=>{if('#'+current?.id!==location.hash)render()})
+render()
+</script></body></html>

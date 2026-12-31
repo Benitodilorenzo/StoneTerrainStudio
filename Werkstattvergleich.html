@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workshop · Felslabor</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--base:#111713;--ink:#f7f2e7;--text:#b8c2b9;--gold:#edc37e;--dim:#1c261f;--line:#354039}
+body{margin:0;background:var(--base);color:var(--ink);font:15px/1.48 system-ui,sans-serif}
+header,footer,.row,nav,.pages,.switch{display:flex;align-items:center;gap:12px}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.25em}
+button{color:inherit;background:none;border:0;cursor:pointer;font:inherit;line-height:1.35}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+header{height:65px;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 3vw}
+header nav{gap:1.65rem;font-size:14px;color:var(--text)}
+.brand{font:600 23px/1 Georgia,serif;letter-spacing:-.03em}
+.brand svg{height:17px;width:28px;stroke:var(--gold);stroke-width:2.6px;fill:none;margin-right:8px}
+main{width:min(1520px,94%);margin:clamp(18px,3vw,44px) auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(248px,23vw,324px);align-items:start;gap:clamp(20px,3.8vw,60px)}
+h1{font:normal clamp(27px,2.4vw,41px)/1.14 Georgia,serif;letter-spacing:-.02em;margin:8px 0 17px}
+.row{justify-content:space-between;margin-bottom:16px;flex-wrap:wrap}
+.tag,h2{color:var(--gold);font:650 11px/1.6 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.16em;margin:0}
+.pages{font-variant-numeric:tabular-nums;font-size:13px;color:var(--text);gap:10px}
+.pages button{width:37px;height:34px;background:var(--dim);border-radius:8px;color:var(--ink);border:1px solid #435346;font-size:19px}
+button:hover{background:#2a392f}
+figure{margin:0}
+#frame{position:relative;display:grid;isolation:isolate;border-radius:10px;overflow:hidden;background:#19221b;box-shadow:0 1px 3px #0006;--at:50%;touch-action:pan-y}
+#frame .picture{grid-area:1/1;min-width:0;min-height:0;display:block}
+#frame img{width:100%;height:auto;display:block;user-select:none;pointer-events:none}
+#frame .picture:first-of-type{z-index:1;clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+#frame.editor{aspect-ratio:1.63}
+#frame.editor .picture{position:absolute;inset:0}
+#frame.editor img{position:absolute;top:-22.49%;left:-10.34%;width:148.88%}
+#list .mini{display:block;width:66px;flex-shrink:0;aspect-ratio:1.626;overflow:hidden;border-radius:4px}
+#list .mini img{width:100%}
+#list .cropped img{transform:translate(14.1%,1%) scale(1.48)}
+.line{height:100%;width:2px;position:absolute;inset:0 auto 0 var(--at);z-index:2;background:#fff2cb;box-shadow:0 0 3px #000a}
+.handle{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);border-radius:100%;background:#102018;color:#ffe7bd;display:grid;place-items:center;width:42px;height:42px;font:24px/1 Georgia;border:2px solid #fff2cb}
+#cut{appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;z-index:4;cursor:ew-resize}
+#cut::-webkit-slider-thumb{-webkit-appearance:none;width:1px;height:1px}
+#cut::-moz-range-thumb{width:1px;height:1px;border:0;background:none}
+#cut:focus-visible{outline-offset:-3px}
+.label{position:absolute;padding:5px 12px;border:1px solid #fff2;border-radius:6px;bottom:15px;z-index:3;font-size:13px;background:#0d170ff2;color:#fff4d8}
+#before{left:15px}#after{right:15px}
+.switch{border-bottom:1px solid var(--line);padding:10px 0;justify-content:space-between;gap:5px}
+.switch button{padding:7px 12px;border-radius:6px;color:var(--text);font-size:14px}
+.switch button[aria-pressed=true]{color:var(--gold);background:#333123}
+figcaption{padding:14px 0;color:var(--text);max-width:77ch}
+aside{padding-top:2px}
+.accent{display:flex;align-items:center;justify-content:space-between;padding:11px 16px;border-radius:7px;background:var(--gold);color:#182019;font-weight:600;gap:15px;margin-bottom:24px}
+#list{display:flex;flex-direction:column;max-height:calc(100vh - 230px);min-height:450px;overflow:auto;scrollbar-color:#606e60 transparent;padding-right:6px;gap:3px}
+#list button{display:flex;align-items:center;gap:12px;padding:7px 9px;border-radius:7px;text-align:left;font-size:14px;border:1px solid transparent}
+#list img{width:66px;aspect-ratio:1.626;object-fit:cover;border-radius:4px}
+#list h2{padding:18px 0 6px}#list h2:first-child{padding-top:0}
+#list [aria-current=true]{border-color:#b69255;background:#2c3327;color:#ffdca2}
+footer{justify-content:space-between;border-top:1px solid var(--line);margin-top:24px;padding-top:18px;color:#a6b0a7;font-size:13px}
+@media(max-width:860px){.layout{grid-template-columns:1fr;gap:10px}#list{max-height:none;min-height:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(141px,1fr))}#list h2{grid-column:1/-1}#list button{padding:5px;font-size:13px;gap:8px}#list .mini{width:49px}.brand{font-size:19px}.label{font-size:11px;padding:3px 8px;bottom:8px}.switch button{font-size:13px;padding:6px 8px}header{height:54px}.handle{width:30px;height:30px;font-size:20px}header nav{gap:12px}footer{flex-wrap:wrap}.row{margin-bottom:9px}#before{left:8px}#after{right:8px}}
+</style>
+<header><a class="brand" href="./Studien.html"><svg viewBox="0 0 34 24"><path d="M1 14 17 2l16 10M1 21 17 9l16 10"/></svg>Felslabor</a><nav><a href="./Studien.html">Studies</a><a href="./Bauplatz.html">Site ↗</a></nav></header>
+<main><div class="layout"><section>
+<div class="row"><span id="kind" class="tag"></span><div class="pages"><button id="prev" aria-label="Previous study">←</button><span id="count"></span><button id="next" aria-label="Next study">→</button></div></div>
+<h1 id="title" aria-live="polite"></h1>
+<figure><div id="frame">
+<div class="picture"><img id="left" alt=""></div><div class="picture"><img id="right" alt=""></div><div class="line"><span class="handle">↔</span></div>
+<span id="before" class="label"></span><span class="label" id="after"></span>
+<input id="cut" type="range" min="0" max="100" step="0.5" value="50" aria-label="Left image crop">
+</div>
+<div class="switch"><button data-p="100"></button><button data-p="50">Compare</button><button data-p="0"></button></div>
+<figcaption id="caption"></figcaption></figure>
+</section>
+<aside><a class="accent" href="Reethof.html" id="open"><span>Open in editor</span><span>↗</span></a><div id="list"></div></aside>
+</div>
+<footer><span>Local WebGPU captures · Drag the divider or use the arrow keys</span><nav><a id="old" href="./Reethof.html">Left original ↗</a><a id="raw" href="./Reethof.html">Right original ↗</a></nav></footer>
+</main>
+<script>
+const $=s=>document.getElementById(s)
+const studies=[]
+let group='Roofs'
+function add(id,title,old,now,url,detail,a='Before',b='Now'){
+ studies.push({id,title,old,now,url,detail,a,b,group})
+}
+function lab(v,area='cliff'){return './Felslabor.html?studie='+v+'#'+area}
+add('reet','Thatched timber house','Dach/ReetNeu','Dach/ReetRegen','Reethof.html','Fresh thatch is straw-colored. Older thatch turns gray and rain streaks darken the reeds. Change the cover and roof age under Construction.','New','79% roof age')
+add('wechsel','Thatch and shingles','Dach/SchindelRegen','Dach/ReetRegen','Reethof.html','Same house and camera at 79% roof age. In this close-up test, grouped thatch surfaces used about 86% fewer roof triangles.','Shingles','Thatch')
+add('zeit','Weathered wood shingles','Dach/SchindelNeu','Dach/SchindelAlt','Bauplatz.html','Chips break up the lower edges. Dark deposits collect under the overlaps.','New','100% roof age')
+add('zelt','Pyramid roof edges','VorRework/Walm','Felsverlauf/Walm','Felslabor.html?studie=plan&profil=fachhof#wall','Rain streaks, ragged edges and weathered grain mark the shingles at the hips and eaves.')
+group='Ruin'
+add('radierer','Remove a section of coping','Abbruch/Mauer','Abbruch/Radierer','Ruine.html','Drag the eraser across the wall. Each stroke cuts through both faces and the coping. Undo restores the piece.')
+add('bresche','A breach at the gate','Abbruch/Radierer','Abbruch/Bresche','Ruine.html','A push at the base opens the passage. The arch on the left remains intact. Fragments share the wall material and detail levels.','Eraser','After impact')
+group='Cliff faces'
+function compare(id,title,file,profile,detail){
+ add(id,title,'VorRework/'+file,'Felsverlauf/'+file,lab(profile,group==='Ground'?'ground':'cliff'),detail)
+}
+compare('grat','Granite ridge','Grat','arete','Intersecting fractures split the ridge into blocks that lean against one another.')
+compare('schicht','Slate slope','Steilhang','escarpment','Individual beds thin out, taper or break at faults while the bedding stays visible.')
+compare('schlucht','Overgrown gorge','Wand','gorge','Damp cracks and small ledges interrupt broad areas of rock.')
+group='Coasts'
+compare('steilwand','Coastal granite','Steilwand','coast','Short cross fractures divide the tall pillars. Select Granite under Rock type for this variant.')
+compare('quarzit','Folded quartzite','Aufbruch','coast&profil=rippen','The beds retain their tilt. Lenses and breaks change their spacing along the surf.')
+compare('kreide','Chalk above the water','Kreide','coast&profil=kreide','Offset fractures break up the regular spacing of the ribs. The green upper edge remains.')
+compare('basalt','Columnar basalt','Basalt','coast&profil=saulen','Columns tilt in groups. Some project farther into the water.')
+compare('karst','Karst coast','Karst','coast&profil=karst','Channels and incisions change direction across the face.')
+compare('abbruch','Layered cliff','Abbruch','coast&profil=baenke','Beds shift and form overhangs above the waterline.')
+compare('vulkan','Volcanic coast','Lava','coast&profil=vulkan','Fractures divide the massive beds along the coast.')
+group='Ground'
+compare('acker','Freshly plowed field','Acker','field','Clods, small collapses and varying furrow depths interrupt the rows.')
+compare('scholle','Soil clods up close','Scholle','field','Broken clods lie along the furrows. Rows follow the ground contours.')
+compare('sand','River sand','Flusssand','sand','Ripple patches taper off into smooth areas and faint crosscurrents.')
+compare('rippel','Ripples up close','Rippel','sand','Raking light reveals the variation in ripple height.')
+let i=0,section
+const path=s=>'./bilder/'+s+'.jpg'
+const buttons=studies.map((v,k)=>{
+ if(v.group!==section){const h=document.createElement('h2');section=h.textContent=v.group;$('list').append(h)}
+ const b=document.createElement('button'),img=new Image()
+ const mini=document.createElement('span')
+ mini.className='mini'+(k<5?' cropped':'')
+ img.alt='';img.src=path(k===1||k===3?v.old:v.now);mini.append(img);b.append(mini,v.title);b.onclick=()=>pick(k);$('list').append(b)
+ return b
+})
+function split(n){
+ $('cut').value=n;$('frame').style.setProperty('--at',n+'%')
+ document.querySelectorAll('.line,.handle').forEach(x=>x.hidden=n===0||n===100)
+ $('before').hidden=n<21;$('after').hidden=n>79
+ for(const b of document.querySelectorAll('[data-p]'))b.setAttribute('aria-pressed',+b.dataset.p===n)
+}
+function pick(n){
+ i=(n+studies.length)%studies.length
+ const v=studies[i]
+ $('frame').classList.toggle('editor',v.old.startsWith('Dach/')||v.old.startsWith('Abbruch/'))
+ $('left').src=$('old').href=path(v.old);$('right').src=$('raw').href=path(v.now)
+ $('left').alt=v.title+' · '+v.a;$('right').alt=v.title+' · '+v.b
+ $('kind').textContent=v.group;$('title').textContent=v.title;$('caption').textContent=v.detail
+ $('count').textContent=String(i+1).padStart(2,'0')+' / '+studies.length
+ $('before').textContent=document.querySelector('[data-p="100"]').textContent=v.a
+ $('after').textContent=document.querySelector('[data-p="0"]').textContent=v.b
+ $('open').href=v.url;$('open').firstChild.textContent=v.url.includes('Felslabor')?'Open in lab':'Open in editor'
+ buttons.forEach((b,k)=>b.setAttribute('aria-current',k===i))
+ const el=buttons[i],box=$('list')
+ if(box.scrollHeight>box.clientHeight){
+  const d=el.getBoundingClientRect(),rect=box.getBoundingClientRect()
+  if(d.top<rect.top||d.bottom>rect.bottom)box.scrollTop+=d.top-rect.top-55
+ }else if(n>=0&&i!==0&&window.scrollY>100)window.scrollTo(0,0)
+ history.replaceState(null,'','#'+v.id)
+ split(50)
+}
+$('cut').oninput=e=>split(+e.target.value)
+for(const b of document.querySelectorAll('[data-p]'))b.onclick=()=>split(+b.dataset.p)
+$('prev').onclick=()=>pick(i-1);$('next').onclick=()=>pick(i+1)
+pick(Math.max(0,studies.findIndex(v=>'#'+v.id===location.hash)))
+</script></html>

@@ -1,0 +1,13 @@
+import granite from './vorschau/granite.jpg'
+import sandstone from './vorschau/sandstone.jpg'
+import free from './vorschau/free.jpg'
+import arete from './vorschau/arete.jpg'
+import gorge from './vorschau/gorge.jpg'
+import shelter from './vorschau/shelter.jpg'
+import coast from './vorschau/coast.jpg'
+import ruin from './vorschau/ruin.jpg'
+import gate from './vorschau/gate.jpg'
+import wall from './vorschau/wall.jpg'
+import ground from './vorschau/ground.jpg'
+import house from './vorschau/house.jpg'
+export const preview={granite,sandstone,free,arete,gorge,shelter,coast,ruin,gate,wall,ground,house}

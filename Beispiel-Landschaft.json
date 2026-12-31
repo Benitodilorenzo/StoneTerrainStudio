@@ -1,0 +1,122 @@
+{
+  "target": "site",
+  "base": "empty",
+  "commands": [
+    {
+      "op": "set",
+      "name": "Under the overhang",
+      "light": 27
+    },
+    {
+      "op": "ground",
+      "patch": {
+        "style": "forest",
+        "size": 43,
+        "seed": 1639,
+        "wet": 0.28,
+        "life": 0.84,
+        "relief": 1.04
+      }
+    },
+    {
+      "op": "place",
+      "id": "dach",
+      "preset": "shelter",
+      "x": -2.7,
+      "z": -8.1,
+      "yaw": 7,
+      "scale": 0.77,
+      "sink": 0.38
+    },
+    {
+      "op": "place",
+      "id": "stein",
+      "preset": "granite",
+      "x": -4.8,
+      "z": 2.48,
+      "yaw": 19,
+      "sink": 0.33
+    },
+    {
+      "op": "place",
+      "id": "schwelle",
+      "preset": "sandstone",
+      "x": 2.36,
+      "z": 1.21,
+      "scale": 0.81,
+      "sink": 0.47
+    },
+    {
+      "op": "add",
+      "id": "brunnen",
+      "template": "spring",
+      "x": -0.54,
+      "z": -0.55
+    },
+    {
+      "op": "add",
+      "id": "mauer",
+      "template": "flussmauer",
+      "x": 5.74,
+      "z": -3.86,
+      "yaw": -28
+    },
+    {
+      "op": "brush",
+      "mode": "path",
+      "radius": 1.22,
+      "power": 0.77,
+      "points": [
+        [
+          -0.74,
+          0.65
+        ],
+        [
+          -1.28,
+          1.3
+        ],
+        [
+          -1.86,
+          2.1
+        ],
+        [
+          -1.87,
+          2.8
+        ],
+        [
+          -1.4,
+          3.54
+        ],
+        [
+          -1.15,
+          4.25
+        ],
+        [
+          -1.4,
+          5.04
+        ],
+        [
+          -1.76,
+          5.83
+        ],
+        [
+          -1.95,
+          6.6
+        ]
+      ]
+    }
+  ],
+  "view": {
+    "mode": "camera",
+    "eye": [
+      8.81,
+      5.8,
+      14.22
+    ],
+    "target": [
+      -0.55,
+      2.15,
+      -3.76
+    ]
+  }
+}

@@ -1,0 +1,1727 @@
+[
+  {
+    "k": "fachhaus",
+    "tris": 25379,
+    "pieces": 5,
+    "assets": 10110,
+    "fullAssets": 62660,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 36536,
+        "visible": 4868,
+        "counts": [
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        "stored": 798540,
+        "closest": 11.031220234797047,
+        "morphBytes": 460572,
+        "moved": 15834,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Timberwork",
+        "total": 25612,
+        "visible": 5114,
+        "counts": [
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        "stored": 660384,
+        "closest": 10.303032760608305,
+        "morphBytes": 921056,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 512,
+        "visible": 128,
+        "counts": [
+          0,
+          0,
+          1,
+          3,
+          0
+        ],
+        "stored": 13248,
+        "closest": 12.062839031927421,
+        "morphBytes": 18560,
+        "blending": 1
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4868,
+        "full": 36536
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 128,
+        "full": 512
+      },
+      {
+        "name": "Timberwork",
+        "model": true,
+        "triangles": 5114,
+        "full": 25612
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 6021,
+        "full": 6021
+      }
+    ],
+    "atlas": {
+      "distance": 15.831837294188645,
+      "extent": 1220.7404435468004,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "fachhof",
+    "tris": 23284,
+    "pieces": 5,
+    "assets": 10340,
+    "fullAssets": 69208,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 36540,
+        "visible": 4178,
+        "counts": [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "stored": 791196,
+        "closest": 12.917106363164068,
+        "morphBytes": 472902,
+        "moved": 16473,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Timberwork",
+        "total": 30172,
+        "visible": 5598,
+        "counts": [
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        "stored": 766248,
+        "closest": 12.176536963349541,
+        "morphBytes": 1022624,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 2496,
+        "visible": 564,
+        "counts": [
+          0,
+          0,
+          1,
+          6,
+          0
+        ],
+        "stored": 64584,
+        "closest": 14.394673510370549,
+        "morphBytes": 90480,
+        "blending": 1
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4178,
+        "full": 36540
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 564,
+        "full": 2496
+      },
+      {
+        "name": "Timberwork",
+        "model": true,
+        "triangles": 5598,
+        "full": 30172
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 3696,
+        "full": 3696
+      }
+    ],
+    "atlas": {
+      "distance": 17.82370849474614,
+      "extent": 1093.7849705647338,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "ringmauer",
+    "tris": 14420,
+    "pieces": 3,
+    "assets": 5172,
+    "fullAssets": 63840,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 39328,
+        "visible": 576,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          18
+        ],
+        "stored": 851628,
+        "closest": 32.57761537021417,
+        "morphBytes": 497686,
+        "moved": 17597,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 24512,
+        "visible": 4596,
+        "counts": [
+          0,
+          0,
+          0,
+          17,
+          0
+        ],
+        "stored": 634248,
+        "closest": 31.95598819156388,
+        "morphBytes": 888560,
+        "blending": 0
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 576,
+        "full": 39328
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 4596,
+        "full": 24512
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      }
+    ],
+    "atlas": {
+      "distance": 39.20595753449506,
+      "extent": 877.9484374083712,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "bergfried",
+    "tris": 28749,
+    "pieces": 4,
+    "assets": 15138,
+    "fullAssets": 82768,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 41552,
+        "visible": 4402,
+        "counts": [
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        "stored": 895704,
+        "closest": 13.414674226767286,
+        "morphBytes": 534728,
+        "moved": 18916,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 41216,
+        "visible": 10736,
+        "counts": [
+          0,
+          0,
+          3,
+          11,
+          0
+        ],
+        "stored": 1066464,
+        "closest": 13.090245957106507,
+        "morphBytes": 1494080,
+        "blending": 3
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4402,
+        "full": 41552
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 10736,
+        "full": 41216
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 4363,
+        "full": 4363
+      }
+    ],
+    "atlas": {
+      "distance": 19.71315049752479,
+      "extent": 1075.158663244291,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "flussmauer",
+    "tris": 15110,
+    "pieces": 4,
+    "assets": 2546,
+    "fullAssets": 15956,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 14036,
+        "visible": 1706,
+        "counts": [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "stored": 305700,
+        "closest": 12.96831376173447,
+        "morphBytes": 178758,
+        "moved": 6237,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 1920,
+        "visible": 840,
+        "counts": [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        "stored": 49680,
+        "closest": 12.954544185811587,
+        "morphBytes": 69600,
+        "blending": 1
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 1706,
+        "full": 14036
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 840,
+        "full": 1920
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 3316,
+        "full": 3316
+      }
+    ],
+    "atlas": {
+      "distance": 15.789805118352078,
+      "extent": 878.2163300328906,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "fischerhuette",
+    "tris": 23930,
+    "pieces": 4,
+    "assets": 9284,
+    "fullAssets": 48748,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 37676,
+        "visible": 4936,
+        "counts": [
+          0,
+          0,
+          3,
+          5,
+          0
+        ],
+        "stored": 822288,
+        "closest": 9.029391235260185,
+        "morphBytes": 481756,
+        "moved": 16586,
+        "unmatched": 0,
+        "blending": 3
+      },
+      {
+        "name": "Stone trim",
+        "total": 11072,
+        "visible": 4348,
+        "counts": [
+          0,
+          0,
+          6,
+          2,
+          0
+        ],
+        "stored": 286488,
+        "closest": 8.89052843787125,
+        "morphBytes": 401360,
+        "blending": 3
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4936,
+        "full": 37676
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 4348,
+        "full": 11072
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 5398,
+        "full": 5398
+      }
+    ],
+    "atlas": {
+      "distance": 13.570852901934607,
+      "extent": 1123.204623560665,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "feldhaus",
+    "tris": 21588,
+    "pieces": 4,
+    "assets": 7242,
+    "fullAssets": 47156,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 38644,
+        "visible": 3950,
+        "counts": [
+          0,
+          0,
+          2,
+          6,
+          0
+        ],
+        "stored": 830256,
+        "closest": 9.060177093615447,
+        "morphBytes": 496204,
+        "moved": 17666,
+        "unmatched": 0,
+        "blending": 2
+      },
+      {
+        "name": "Stone trim",
+        "total": 8512,
+        "visible": 3292,
+        "counts": [
+          0,
+          0,
+          6,
+          2,
+          0
+        ],
+        "stored": 220248,
+        "closest": 8.927651083360068,
+        "morphBytes": 308560,
+        "blending": 3
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 3950,
+        "full": 38644
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 3292,
+        "full": 8512
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 5098,
+        "full": 5098
+      }
+    ],
+    "atlas": {
+      "distance": 13.57619841440035,
+      "extent": 1124.1854049775698,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "kuestenhof",
+    "tris": 20407,
+    "pieces": 4,
+    "assets": 6940,
+    "fullAssets": 49148,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 37116,
+        "visible": 4380,
+        "counts": [
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        "stored": 805392,
+        "closest": 14.590349785978622,
+        "morphBytes": 470088,
+        "moved": 16368,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 12032,
+        "visible": 2560,
+        "counts": [
+          0,
+          0,
+          1,
+          11,
+          0
+        ],
+        "stored": 311328,
+        "closest": 14.531953960456118,
+        "morphBytes": 436160,
+        "blending": 1
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4380,
+        "full": 37116
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 2560,
+        "full": 12032
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 4219,
+        "full": 4219
+      }
+    ],
+    "atlas": {
+      "distance": 19.367281207267094,
+      "extent": 1007.6173757421344,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "kalkhof",
+    "tris": 24674,
+    "pieces": 4,
+    "assets": 11174,
+    "fullAssets": 54756,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 38180,
+        "visible": 4642,
+        "counts": [
+          0,
+          0,
+          3,
+          5,
+          0
+        ],
+        "stored": 828408,
+        "closest": 8.90901231006052,
+        "morphBytes": 484782,
+        "moved": 16785,
+        "unmatched": 0,
+        "blending": 2
+      },
+      {
+        "name": "Stone trim",
+        "total": 16576,
+        "visible": 6532,
+        "counts": [
+          0,
+          0,
+          6,
+          2,
+          0
+        ],
+        "stored": 428904,
+        "closest": 8.739032336428819,
+        "morphBytes": 600880,
+        "blending": 3
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4642,
+        "full": 38180
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 6532,
+        "full": 16576
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 4252,
+        "full": 4252
+      }
+    ],
+    "atlas": {
+      "distance": 13.907860875092044,
+      "extent": 1267.713286048569,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "hofmauer",
+    "tris": 15196,
+    "pieces": 4,
+    "assets": 2934,
+    "fullAssets": 18992,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 14768,
+        "visible": 1726,
+        "counts": [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "stored": 320976,
+        "closest": 14.260247556801824,
+        "morphBytes": 188698,
+        "moved": 6587,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 4224,
+        "visible": 1208,
+        "counts": [
+          0,
+          0,
+          3,
+          4,
+          0
+        ],
+        "stored": 109296,
+        "closest": 14.04931529380707,
+        "morphBytes": 153120,
+        "blending": 3
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 1726,
+        "full": 14768
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 1208,
+        "full": 4224
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 3014,
+        "full": 3014
+      }
+    ],
+    "atlas": {
+      "distance": 17.19718027620552,
+      "extent": 875.4897767345656,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "bergtor",
+    "tris": 18244,
+    "pieces": 4,
+    "assets": 5328,
+    "fullAssets": 41940,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 33620,
+        "visible": 3768,
+        "counts": [
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        "stored": 727008,
+        "closest": 16.381696704939895,
+        "morphBytes": 437620,
+        "moved": 15002,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 8320,
+        "visible": 1560,
+        "counts": [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "stored": 215280,
+        "closest": 16.306813291426796,
+        "morphBytes": 301600,
+        "blending": 0
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 3768,
+        "full": 33620
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 1560,
+        "full": 8320
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 3668,
+        "full": 3668
+      }
+    ],
+    "atlas": {
+      "distance": 20.233664969802273,
+      "extent": 924.8440355130398,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "mauerzug",
+    "tris": 16679,
+    "pieces": 4,
+    "assets": 4304,
+    "fullAssets": 35916,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 29900,
+        "visible": 3176,
+        "counts": [
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        "stored": 645024,
+        "closest": 16.35595635402111,
+        "morphBytes": 383752,
+        "moved": 13436,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 6016,
+        "visible": 1128,
+        "counts": [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "stored": 155664,
+        "closest": 16.30466123090139,
+        "morphBytes": 218080,
+        "blending": 0
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 3176,
+        "full": 29900
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 1128,
+        "full": 6016
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 3127,
+        "full": 3127
+      }
+    ],
+    "atlas": {
+      "distance": 20.24217119377978,
+      "extent": 924.660993846109,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "langhaus",
+    "tris": 22861,
+    "pieces": 4,
+    "assets": 9162,
+    "fullAssets": 50020,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 37924,
+        "visible": 4494,
+        "counts": [
+          0,
+          0,
+          3,
+          5,
+          0
+        ],
+        "stored": 821676,
+        "closest": 8.955174907437119,
+        "morphBytes": 484494,
+        "moved": 16737,
+        "unmatched": 0,
+        "blending": 3
+      },
+      {
+        "name": "Stone trim",
+        "total": 12096,
+        "visible": 4668,
+        "counts": [
+          0,
+          0,
+          6,
+          2,
+          0
+        ],
+        "stored": 312984,
+        "closest": 9.022429866691484,
+        "morphBytes": 438480,
+        "blending": 3
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 4494,
+        "full": 37924
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 4668,
+        "full": 12096
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 4451,
+        "full": 4451
+      }
+    ],
+    "atlas": {
+      "distance": 13.563813507389058,
+      "extent": 1202.9447840130874,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "quellhof",
+    "tris": 25533,
+    "pieces": 4,
+    "assets": 10966,
+    "fullAssets": 53538,
+    "lod": [
+      {
+        "name": "Wall run",
+        "total": 37538,
+        "visible": 5998,
+        "counts": [
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        "stored": 832644,
+        "closest": 12.277837196673635,
+        "morphBytes": 493546,
+        "moved": 15863,
+        "unmatched": 0,
+        "blending": 0
+      },
+      {
+        "name": "Stone trim",
+        "total": 16000,
+        "visible": 4968,
+        "counts": [
+          0,
+          0,
+          5,
+          11,
+          0
+        ],
+        "stored": 414000,
+        "closest": 12.98489656259198,
+        "morphBytes": 580000,
+        "blending": 5
+      }
+    ],
+    "groups": [
+      {
+        "name": "Wall run",
+        "model": true,
+        "triangles": 5998,
+        "full": 37538
+      },
+      {
+        "name": "Stone trim",
+        "model": true,
+        "triangles": 4968,
+        "full": 16000
+      },
+      {
+        "name": "Surroundings",
+        "model": false,
+        "triangles": 9248,
+        "full": 9248
+      },
+      {
+        "name": "Wild herbs",
+        "model": false,
+        "triangles": 5319,
+        "full": 5319
+      }
+    ],
+    "atlas": {
+      "distance": 17.494349475967883,
+      "extent": 1157.604782264352,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 0,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": null
+    }
+  },
+  {
+    "k": "brandungstor",
+    "tris": 68262,
+    "pieces": 4,
+    "assets": 56390,
+    "fullAssets": 157256,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 157256,
+        "visible": 56390,
+        "counts": [
+          0,
+          9,
+          26,
+          50,
+          0
+        ],
+        "stored": 7714284,
+        "closest": 44.96814317761608
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 6444,
+        "counts": [
+          0,
+          1,
+          2,
+          32,
+          0
+        ],
+        "stored": 413112,
+        "closest": 27.295749015067003
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 56390,
+        "full": 157256
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 6444,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 4672,
+        "full": 4672
+      },
+      {
+        "name": "Rock vegetation",
+        "model": false,
+        "triangles": 756,
+        "full": 756
+      }
+    ]
+  },
+  {
+    "k": "rippen",
+    "tris": 37924,
+    "pieces": 3,
+    "assets": 31170,
+    "fullAssets": 124808,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 124808,
+        "visible": 31170,
+        "counts": [
+          0,
+          1,
+          15,
+          68,
+          0
+        ],
+        "stored": 6183624,
+        "closest": 59.89295816340631
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 3290,
+        "counts": [
+          0,
+          0,
+          2,
+          23,
+          0
+        ],
+        "stored": 402450,
+        "closest": 83.26092836818376
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 31170,
+        "full": 124808
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 3290,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 3464,
+        "full": 3464
+      }
+    ]
+  },
+  {
+    "k": "vulkan",
+    "tris": 39258,
+    "pieces": 3,
+    "assets": 33812,
+    "fullAssets": 125736,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 125736,
+        "visible": 33812,
+        "counts": [
+          0,
+          5,
+          21,
+          47,
+          0
+        ],
+        "stored": 6199332,
+        "closest": 40.61824382380546
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 4118,
+        "counts": [
+          0,
+          0,
+          4,
+          31,
+          0
+        ],
+        "stored": 416334,
+        "closest": 58.865360966851554
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 33812,
+        "full": 125736
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 4118,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 1328,
+        "full": 1328
+      }
+    ]
+  },
+  {
+    "k": "riss",
+    "tris": 42670,
+    "pieces": 3,
+    "assets": 34176,
+    "fullAssets": 126408,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 126408,
+        "visible": 34176,
+        "counts": [
+          0,
+          1,
+          37,
+          53,
+          0
+        ],
+        "stored": 6288972,
+        "closest": 55.22685658807363
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 3682,
+        "counts": [
+          0,
+          0,
+          4,
+          31,
+          0
+        ],
+        "stored": 408498,
+        "closest": 61.1900841680924
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 34176,
+        "full": 126408
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 3682,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 4812,
+        "full": 4812
+      }
+    ]
+  },
+  {
+    "k": "saulen",
+    "tris": 47644,
+    "pieces": 3,
+    "assets": 42414,
+    "fullAssets": 121088,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 121088,
+        "visible": 42414,
+        "counts": [
+          0,
+          18,
+          40,
+          31,
+          0
+        ],
+        "stored": 6078864,
+        "closest": 43.900495724146076
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 4646,
+        "counts": [
+          0,
+          0,
+          4,
+          45,
+          0
+        ],
+        "stored": 424842,
+        "closest": 43.798994509197
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 42414,
+        "full": 121088
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 4646,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 584,
+        "full": 584
+      }
+    ]
+  },
+  {
+    "k": "kreide",
+    "tris": 24754,
+    "pieces": 2,
+    "assets": 21470,
+    "fullAssets": 108976,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 108976,
+        "visible": 21470,
+        "counts": [
+          0,
+          0,
+          19,
+          54,
+          0
+        ],
+        "stored": 5308620,
+        "closest": 82.22107285953234
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 3284,
+        "counts": [
+          0,
+          0,
+          1,
+          24,
+          0
+        ],
+        "stored": 402396,
+        "closest": 78.93112359444547
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 21470,
+        "full": 108976
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 3284,
+        "full": 17856
+      }
+    ]
+  },
+  {
+    "k": "baenke",
+    "tris": 31358,
+    "pieces": 3,
+    "assets": 27166,
+    "fullAssets": 113824,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 113824,
+        "visible": 27166,
+        "counts": [
+          0,
+          0,
+          4,
+          87,
+          0
+        ],
+        "stored": 5650968,
+        "closest": 129.8999934756852
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 3612,
+        "counts": [
+          0,
+          0,
+          2,
+          23,
+          0
+        ],
+        "stored": 407604,
+        "closest": 93.4658274454138
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 27166,
+        "full": 113824
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 3612,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 580,
+        "full": 580
+      }
+    ]
+  },
+  {
+    "k": "nadeln",
+    "tris": 45970,
+    "pieces": 4,
+    "assets": 35794,
+    "fullAssets": 127824,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 127824,
+        "visible": 35794,
+        "counts": [
+          0,
+          1,
+          35,
+          51,
+          0
+        ],
+        "stored": 6389016,
+        "closest": 56.26710207387817
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 3920,
+        "counts": [
+          0,
+          0,
+          4,
+          31,
+          0
+        ],
+        "stored": 412818,
+        "closest": 71.05956606424999
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 35794,
+        "full": 127824
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 3920,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 5572,
+        "full": 5572
+      },
+      {
+        "name": "Rock vegetation",
+        "model": false,
+        "triangles": 684,
+        "full": 684
+      }
+    ]
+  },
+  {
+    "k": "karst",
+    "tris": 45524,
+    "pieces": 4,
+    "assets": 33082,
+    "fullAssets": 129112,
+    "lod": [
+      {
+        "name": "Sea cliff",
+        "total": 129112,
+        "visible": 33082,
+        "counts": [
+          0,
+          0,
+          32,
+          70,
+          0
+        ],
+        "stored": 6424980,
+        "closest": 63.076330709227356
+      },
+      {
+        "name": "Surf",
+        "total": 17856,
+        "visible": 3978,
+        "counts": [
+          0,
+          0,
+          4,
+          31,
+          0
+        ],
+        "stored": 413268,
+        "closest": 83.58194542328764
+      }
+    ],
+    "groups": [
+      {
+        "name": "Sea cliff",
+        "model": true,
+        "triangles": 33082,
+        "full": 129112
+      },
+      {
+        "name": "Surf",
+        "model": false,
+        "triangles": 3978,
+        "full": 17856
+      },
+      {
+        "name": "Windswept trees",
+        "model": false,
+        "triangles": 7380,
+        "full": 7380
+      },
+      {
+        "name": "Rock vegetation",
+        "model": false,
+        "triangles": 1084,
+        "full": 1084
+      }
+    ]
+  }
+]

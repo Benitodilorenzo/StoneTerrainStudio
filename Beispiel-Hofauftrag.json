@@ -1,0 +1,19 @@
+{
+ "format":"anderswelt-labor-1",
+ "target":"site",
+ "base":"empty",
+ "commands":[
+  {"op":"set","name":"The Old Green","light":29},
+  {"op":"ground","patch":{"style":"meadow","size":32,"seed":460,"relief":0.97,"life":0.72}},
+  {"op":"brush","mode":"raise","points":[[-7,-6],[-4,-7],[2,-7]],"radius":6.2,"power":0.54},
+  {"op":"brush","mode":"path","points":[[-7,6],[-6,5],[-5,4],[-4,3],[-3,2],[-2,1]],"radius":1.93,"power":1.3},
+  {"op":"add","template":"fachhaus","id":"haus","x":0.1,"z":-3.1,"yaw":-6},
+  {"op":"edit","id":"haus","patch":{"rock":"slate","brace":"knee","seed":582,"wear":0.72}},
+  {"op":"draw","id":"zaun","plan":{"kind":"wall","bond":"river","height":0.96,"thickness":0.57,"coping":true,"rock":"gneiss","wear":0.79},"points":[[-1.95,6.6],[-0.2,6.25],[2.6,6.34],[4.5,5.93],[7.2,3.54]]},
+  {"op":"add","template":"well","id":"wasser","x":-6.1,"z":1.3,"yaw":18},
+  {"op":"brush","mode":"mud","radius":1.75,"power":0.83,"points":[[-5.48,3.36],[-4.8,3.66]]},
+  {"op":"brush","mode":"foot","power":0.88,"points":[[-5.6,4.23,-0.73,1],[-5.38,3.72,-0.65,-1],[-4.88,3.39,-0.71,1]]}
+ ],
+ "samples":[[-5.6,4.23],[0,0],[1,1]],
+ "view":{"mode":"camera","eye":[-12.5,7.15,16.7],"target":[0.27,1.66,0.2]}
+}

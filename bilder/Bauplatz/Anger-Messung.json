@@ -1,0 +1,325 @@
+{
+  "stats": {
+    "mode": "orbit",
+    "items": [
+      {
+        "id": "haus",
+        "y": -0.02799456116605098,
+        "full": 53732,
+        "triangles": 10554,
+        "extras": 0,
+        "draws": 3,
+        "shadowSource": 0,
+        "lods": [
+          {
+            "name": "Wall run",
+            "total": 36536,
+            "visible": 4842,
+            "counts": [
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            "stored": 798336,
+            "closest": 18.226054432302377,
+            "morphBytes": 460754,
+            "moved": 15847,
+            "unmatched": 0,
+            "blending": 0
+          },
+          {
+            "name": "Stone trim",
+            "total": 512,
+            "visible": 96,
+            "counts": [
+              0,
+              0,
+              0,
+              4,
+              0
+            ],
+            "stored": 13248,
+            "closest": 19.171858314007544,
+            "morphBytes": 18560,
+            "blending": 0
+          },
+          {
+            "name": "Timberwork",
+            "total": 16684,
+            "visible": 5616,
+            "counts": [
+              0,
+              0,
+              0,
+              9,
+              0
+            ],
+            "stored": 462264,
+            "closest": 17.65554775578492,
+            "morphBytes": 576416,
+            "blending": 0
+          }
+        ],
+        "view": {
+          "distance": 23.83085407130343,
+          "extent": 853.0863954466807,
+          "blend": 0,
+          "state": "mesh",
+          "direction": -1,
+          "bytes": 0,
+          "patchSize": 0,
+          "progress": 144,
+          "status": "",
+          "pending": false,
+          "bridgeCaptures": 0,
+          "atlas": {
+            "format": "anderswelt-building-atlas-1",
+            "views": 144,
+            "byteSize": 15076844,
+            "tile": 256,
+            "grid": 12,
+            "size": 3072,
+            "side": 15.29061365121395,
+            "origin": [
+              0.08701872825622559,
+              2.9651661491394044,
+              0.08692777156829834
+            ],
+            "coverage": [
+              [
+                16,
+                -10
+              ],
+              [
+                36,
+                0
+              ],
+              [
+                32,
+                12
+              ],
+              [
+                27,
+                26
+              ],
+              [
+                20,
+                43
+              ],
+              [
+                12,
+                64
+              ],
+              [
+                1,
+                90
+              ]
+            ],
+            "ms": 2043
+          }
+        }
+      },
+      {
+        "id": "zaun",
+        "y": 0.16584676650352795,
+        "full": 13860,
+        "triangles": 2620,
+        "extras": 2186,
+        "draws": 3,
+        "shadowSource": 0,
+        "lods": [
+          {
+            "name": "Wall run",
+            "total": 11300,
+            "visible": 1564,
+            "counts": [
+              0,
+              0,
+              0,
+              10,
+              0
+            ],
+            "stored": 248088,
+            "closest": 15.54521865534978,
+            "morphBytes": 144760,
+            "moved": 4952,
+            "unmatched": 0,
+            "blending": 0
+          },
+          {
+            "name": "Stone trim",
+            "total": 2560,
+            "visible": 1056,
+            "counts": [
+              0,
+              0,
+              6,
+              1,
+              0
+            ],
+            "stored": 66240,
+            "closest": 15.436931846605676,
+            "morphBytes": 92800,
+            "blending": 3
+          }
+        ],
+        "view": {
+          "distance": 20.13176817872707,
+          "extent": 734.9672361651486,
+          "blend": 0,
+          "state": "mesh",
+          "direction": -1,
+          "bytes": 0,
+          "patchSize": 0,
+          "progress": 0,
+          "status": "",
+          "pending": false,
+          "bridgeCaptures": 0,
+          "atlas": null
+        }
+      },
+      {
+        "id": "wasser",
+        "y": -0.08830086420979888,
+        "full": 10465,
+        "triangles": 2649,
+        "extras": 0,
+        "draws": 4,
+        "shadowSource": 0,
+        "lods": [
+          {
+            "name": "Well rim",
+            "total": 2880,
+            "visible": 540,
+            "counts": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "stored": 74520,
+            "closest": 16.67142902421535,
+            "morphBytes": 104400,
+            "blending": 0
+          },
+          {
+            "name": "Oak winch",
+            "total": 1124,
+            "visible": 336,
+            "counts": [
+              0,
+              0,
+              0,
+              8,
+              0
+            ],
+            "stored": 32520,
+            "closest": 17.150240270548924,
+            "morphBytes": 37472,
+            "blending": 0
+          },
+          {
+            "name": "Rope and hardware",
+            "total": 6404,
+            "visible": 1716,
+            "counts": [
+              0,
+              0,
+              0,
+              8,
+              0
+            ],
+            "stored": 162360,
+            "closest": 16.869757218647756
+          }
+        ],
+        "view": {
+          "distance": 17.758889548737006,
+          "extent": 391.0240302210947,
+          "blend": 0,
+          "state": "mesh",
+          "direction": -1,
+          "bytes": 0,
+          "patchSize": 0,
+          "progress": 0,
+          "status": "",
+          "pending": false,
+          "bridgeCaptures": 0,
+          "atlas": null
+        }
+      }
+    ],
+    "cache": {
+      "entries": 1,
+      "working": 0,
+      "limit": 92274688,
+      "memory": 15076844,
+      "active": 0
+    },
+    "footmarks": {
+      "cells": 22,
+      "extraTriangles": 3118,
+      "stepMm": 13,
+      "compression": 0.015375925732429241
+    },
+    "terrain": 65070,
+    "growth": 76815,
+    "triangles": 0,
+    "draws": 0,
+    "camera": [
+      -12.5,
+      7.149999999999999,
+      16.7
+    ],
+    "target": [
+      0.27,
+      1.66,
+      0.2
+    ]
+  },
+  "webgpu": true,
+  "samples": [
+    {
+      "x": -5.6,
+      "z": 4.23,
+      "height": -0.06945221974767855,
+      "material": "meadow",
+      "cover": 0,
+      "wear": 0.9999999999999999,
+      "wet": 0.8510487551860728,
+      "compression": 0.8775945901870728,
+      "pooling": 0.007805895839015688,
+      "rawCover": -0.49074228241615625,
+      "mud": 0.49074228241615625
+    },
+    {
+      "x": 0,
+      "z": 0,
+      "height": -0.01399456150829792,
+      "cover": 1,
+      "wear": 0.9860000014305115,
+      "wet": 0.3857724368572235,
+      "material": "meadow",
+      "rawCover": 1,
+      "mud": 0,
+      "compression": 0,
+      "pooling": 0
+    },
+    {
+      "x": 1,
+      "z": 1,
+      "height": 0.13572054356336594,
+      "cover": 0.8655773997306824,
+      "wear": 0,
+      "wet": 0.09850510582327843,
+      "material": "meadow",
+      "rawCover": 0.8655773997306824,
+      "mud": 0,
+      "compression": 0,
+      "pooling": 0
+    }
+  ]
+}

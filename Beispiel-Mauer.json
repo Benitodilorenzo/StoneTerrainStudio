@@ -1,0 +1,64 @@
+{
+  "kind": "wall",
+  "bond": "mixed",
+  "trim": "stone",
+  "coping": false,
+  "crown": "plain",
+  "points": [
+    [
+      -6,
+      -1,
+      1.18
+    ],
+    [
+      -3.4,
+      1.4,
+      2.46
+    ],
+    [
+      2.5,
+      1.4,
+      3.8
+    ],
+    [
+      5,
+      0.5,
+      2.36
+    ],
+    [
+      6,
+      -2,
+      1.18
+    ]
+  ],
+  "height": 2.65,
+  "thickness": 0.55,
+  "roof": "none",
+  "rise": 1.8,
+  "seed": 374,
+  "rock": "gneiss",
+  "openings": [
+    {
+      "kind": "arch",
+      "edge": 1,
+      "at": 2.44,
+      "width": 1.78,
+      "height": 2.22,
+      "sill": 0
+    },
+    {
+      "kind": "round",
+      "edge": 1,
+      "at": 4.65,
+      "width": 0.77,
+      "height": 0.77,
+      "sill": 1.65
+    }
+  ],
+  "block": 0.395,
+  "wear": 0.58,
+  "moss": 0.28,
+  "wet": 0.09,
+  "life": 0.8,
+  "light": 35
+}

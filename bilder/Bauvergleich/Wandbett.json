@@ -1,0 +1,156 @@
+[
+  {
+    "key": "fachhaus",
+    "steps": 143,
+    "vertices": 19908,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.08230853080749512,
+    "moved": 15834,
+    "unmatched": 0,
+    "morphBytes": 460572
+  },
+  {
+    "key": "fachhof",
+    "steps": 143,
+    "vertices": 20190,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.03756308555603027,
+    "moved": 16473,
+    "unmatched": 0,
+    "morphBytes": 472902
+  },
+  {
+    "key": "ringmauer",
+    "steps": 143,
+    "vertices": 20944,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.07417726516723633,
+    "moved": 17597,
+    "unmatched": 0,
+    "morphBytes": 497686
+  },
+  {
+    "key": "bergfried",
+    "steps": 143,
+    "vertices": 22492,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.04131650924682617,
+    "moved": 18916,
+    "unmatched": 0,
+    "morphBytes": 534728
+  },
+  {
+    "key": "flussmauer",
+    "steps": 143,
+    "vertices": 7620,
+    "stageCount": 5,
+    "moving": 90,
+    "maxChange": 0.07227295637130737,
+    "moved": 6237,
+    "unmatched": 0,
+    "morphBytes": 178758
+  },
+  {
+    "key": "fischerhuette",
+    "steps": 143,
+    "vertices": 20796,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.0864250659942627,
+    "moved": 16586,
+    "unmatched": 0,
+    "morphBytes": 481756
+  },
+  {
+    "key": "feldhaus",
+    "steps": 143,
+    "vertices": 20740,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.06466197967529297,
+    "moved": 17666,
+    "unmatched": 0,
+    "morphBytes": 496204
+  },
+  {
+    "key": "kuestenhof",
+    "steps": 143,
+    "vertices": 20078,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.04610633850097656,
+    "moved": 16368,
+    "unmatched": 0,
+    "morphBytes": 470088
+  },
+  {
+    "key": "kalkhof",
+    "steps": 143,
+    "vertices": 20816,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.03690361976623535,
+    "moved": 16785,
+    "unmatched": 0,
+    "morphBytes": 484782
+  },
+  {
+    "key": "hofmauer",
+    "steps": 143,
+    "vertices": 8040,
+    "stageCount": 5,
+    "moving": 90,
+    "maxChange": 0.05424928665161133,
+    "moved": 6587,
+    "unmatched": 0,
+    "morphBytes": 188698
+  },
+  {
+    "key": "bergtor",
+    "steps": 143,
+    "vertices": 18966,
+    "stageCount": 5,
+    "moving": 90,
+    "maxChange": 0.0425337553024292,
+    "moved": 15002,
+    "unmatched": 0,
+    "morphBytes": 437620
+  },
+  {
+    "key": "mauerzug",
+    "steps": 143,
+    "vertices": 16304,
+    "stageCount": 5,
+    "moving": 88,
+    "maxChange": 0.05744600296020508,
+    "moved": 13436,
+    "unmatched": 0,
+    "morphBytes": 383752
+  },
+  {
+    "key": "langhaus",
+    "steps": 143,
+    "vertices": 20848,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.06329226493835449,
+    "moved": 16737,
+    "unmatched": 0,
+    "morphBytes": 484494
+  },
+  {
+    "key": "quellhof",
+    "steps": 143,
+    "vertices": 22622,
+    "stageCount": 5,
+    "moving": 92,
+    "maxChange": 0.06610023975372314,
+    "moved": 15863,
+    "unmatched": 0,
+    "morphBytes": 493546
+  }
+]

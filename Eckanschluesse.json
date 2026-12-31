@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fachhaus",
+    "blocks": 8,
+    "tests": 24,
+    "faces": 672,
+    "vertices": 272,
+    "vertexBytes": 14144,
+    "targetBytes": 18560,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "fachhof",
+    "blocks": 39,
+    "tests": 117,
+    "faces": 3276,
+    "vertices": 1326,
+    "vertexBytes": 68952,
+    "targetBytes": 90480,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "ringmauer",
+    "blocks": 383,
+    "tests": 1149,
+    "faces": 32172,
+    "vertices": 13022,
+    "vertexBytes": 677144,
+    "targetBytes": 888560,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "bergfried",
+    "blocks": 644,
+    "tests": 1932,
+    "faces": 54096,
+    "vertices": 21896,
+    "vertexBytes": 1138592,
+    "targetBytes": 1494080,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "flussmauer",
+    "blocks": 30,
+    "tests": 90,
+    "faces": 2520,
+    "vertices": 1020,
+    "vertexBytes": 53040,
+    "targetBytes": 69600,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "fischerhuette",
+    "blocks": 173,
+    "tests": 519,
+    "faces": 14532,
+    "vertices": 5882,
+    "vertexBytes": 305864,
+    "targetBytes": 401360,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "feldhaus",
+    "blocks": 133,
+    "tests": 399,
+    "faces": 11172,
+    "vertices": 4522,
+    "vertexBytes": 235144,
+    "targetBytes": 308560,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "kuestenhof",
+    "blocks": 188,
+    "tests": 564,
+    "faces": 15792,
+    "vertices": 6392,
+    "vertexBytes": 332384,
+    "targetBytes": 436160,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "kalkhof",
+    "blocks": 259,
+    "tests": 777,
+    "faces": 21756,
+    "vertices": 8806,
+    "vertexBytes": 457912,
+    "targetBytes": 600880,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "hofmauer",
+    "blocks": 66,
+    "tests": 198,
+    "faces": 5544,
+    "vertices": 2244,
+    "vertexBytes": 116688,
+    "targetBytes": 153120,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "bergtor",
+    "blocks": 130,
+    "tests": 390,
+    "faces": 10920,
+    "vertices": 4420,
+    "vertexBytes": 229840,
+    "targetBytes": 301600,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "mauerzug",
+    "blocks": 94,
+    "tests": 282,
+    "faces": 7896,
+    "vertices": 3196,
+    "vertexBytes": 166192,
+    "targetBytes": 218080,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "langhaus",
+    "blocks": 189,
+    "tests": 567,
+    "faces": 15876,
+    "vertices": 6426,
+    "vertexBytes": 334152,
+    "targetBytes": 438480,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  },
+  {
+    "id": "quellhof",
+    "blocks": 250,
+    "tests": 750,
+    "faces": 21000,
+    "vertices": 8500,
+    "vertexBytes": 442000,
+    "targetBytes": 580000,
+    "triangles": [
+      64,
+      44,
+      28,
+      12
+    ]
+  }
+]

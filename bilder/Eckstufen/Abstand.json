@@ -1,0 +1,125 @@
+[
+  {
+    "key": "Edge",
+    "result": [
+      {
+        "levels": [
+          0,
+          1
+        ],
+        "mean": 3.8915,
+        "max": 160.67,
+        "over24Percent": 3.546
+      },
+      {
+        "levels": [
+          0,
+          2
+        ],
+        "mean": 9.8906,
+        "max": 155.33,
+        "over24Percent": 9.889
+      },
+      {
+        "levels": [
+          0,
+          3
+        ],
+        "mean": 10.2051,
+        "max": 156,
+        "over24Percent": 11.74
+      },
+      {
+        "levels": [
+          2,
+          3
+        ],
+        "mean": 9.2478,
+        "max": 155.33,
+        "over24Percent": 10.537
+      }
+    ]
+  },
+  {
+    "key": "Portal",
+    "result": [
+      {
+        "levels": [
+          0,
+          1
+        ],
+        "mean": 5.2209,
+        "max": 173.33,
+        "over24Percent": 5.272
+      },
+      {
+        "levels": [
+          0,
+          2
+        ],
+        "mean": 8.9734,
+        "max": 169,
+        "over24Percent": 8.831
+      },
+      {
+        "levels": [
+          0,
+          3
+        ],
+        "mean": 11.0382,
+        "max": 169,
+        "over24Percent": 13.135
+      },
+      {
+        "levels": [
+          2,
+          3
+        ],
+        "mean": 7.586,
+        "max": 144.33,
+        "over24Percent": 8.258
+      }
+    ]
+  },
+  {
+    "key": "Far",
+    "result": [
+      {
+        "levels": [
+          0,
+          1
+        ],
+        "mean": 4.6328,
+        "max": 92,
+        "over24Percent": 2.622
+      },
+      {
+        "levels": [
+          0,
+          2
+        ],
+        "mean": 7.1814,
+        "max": 117,
+        "over24Percent": 4.551
+      },
+      {
+        "levels": [
+          0,
+          3
+        ],
+        "mean": 8.9466,
+        "max": 125,
+        "over24Percent": 8.868
+      },
+      {
+        "levels": [
+          2,
+          3
+        ],
+        "mean": 5.5124,
+        "max": 113,
+        "over24Percent": 4.628
+      }
+    ]
+  }
+]

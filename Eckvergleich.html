@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Corner bond · Four detail levels</title>
+<style>
+*{box-sizing:border-box}html{background:#121916;color:#eeebde;font:14px/1.45 system-ui,sans-serif;color-scheme:dark}body{max-width:1640px;margin:auto;padding:17px 2.45vw 32px}
+h1{font:normal clamp(23px,2.4vw,36px) Georgia,serif;margin:3px 0}
+div.top,.bar,nav,figcaption,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+div.top{padding-bottom:14px}small{font-size:10px;font-weight:650;letter-spacing:.18em;color:#e3c392}
+a{color:#e6c79c;text-decoration:none}a:hover{text-decoration:underline}
+nav{display:inline-flex;gap:3px;background:#1f2924;border-radius:4px;padding:3px}
+button{color:#e0e6dd;font:inherit;background:transparent;border:0;border-radius:3px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{color:#102017;background:#e6cb9d}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 15px}
+figure{margin:0;position:relative;background:#0e1612;border-radius:5px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;aspect-ratio:1366/800;object-fit:cover}
+figcaption{position:absolute;top:10px;left:11px;background:#111b17e8;color:#faf1de;border-radius:3px;padding:5px 11px;font-size:12px;pointer-events:none}
+strong{color:#ebc58a;padding-right:6px}footer{margin-top:16px;justify-content:start}p{margin:0;color:#bbc7be}
+@media(min-width:950px){body{max-width:min(1640px,170vh)}}@media(max-width:750px){main{grid-template-columns:1fr}}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #efcc86;outline-offset:3px}
+#toggle{display:flex;align-items:center;gap:8px;white-space:nowrap;box-shadow:inset 0 0 0 1px #766951}
+#toggle svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.55}
+nav{flex-wrap:wrap}
+#compare{max-width:min(100%,calc((100svh - 202px)*1.7075),1366px);margin:auto}
+#compare.far{max-width:min(100%,calc((100svh - 202px)*1.046),680px)}
+#choices{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:0 auto 10px}
+#choices label{display:flex;align-items:center;gap:9px;color:#b9c9bd;font-size:13px}
+#choices select{font:inherit;max-width:100%;padding:5px 8px;color:#f5e1b5;border:1px solid #47584e;background:#1f2924;border-radius:4px}
+#swap{padding:4px 8px;color:#f4cd86;font-size:21px;line-height:1.2}
+#swap:hover,#toggle:hover{box-shadow:inset 0 0 0 1px #f4cd86}
+#wipe{--cut:50%;position:relative;overflow:hidden;border-radius:4px;background:#0e1612;aspect-ratio:1366/800;isolation:isolate}
+.far #wipe{aspect-ratio:340/325}
+#wipe img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none}
+#wipe img:last-of-type{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#wipe input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y;margin:0;z-index:2}
+#wipe:focus-within{outline:2px solid #dcb987;outline-offset:2px}
+#wipe i{position:absolute;inset:0 auto 0 var(--cut);margin-left:-1px;width:2px;background:#f7d598;box-shadow:0 0 5px #12191688;pointer-events:none}
+#wipe i:after{content:"↔";position:absolute;top:50%;transform:translate(-50%,-50%);left:50%;display:grid;place-items:center;width:34px;height:34px;border-radius:24px;color:#132017;background:#f7d598;font:21px/1 system-ui}
+#compare p{margin:8px 0 0;font-size:13px;text-align:center}
+@media(min-width:861px){main.far{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:950px),(max-height:490px){#compare,#compare.far{max-width:100%}}
+@media(max-width:610px){#choices label span{display:none}#choices label{min-width:0}#choices select{font-size:12px;padding:6px 3px}nav{width:100%;gap:0}nav button{font-size:12px;padding:7px 6px}#toggle{font-size:13px;padding:6px 8px}}
+</style></head>
+<body><div class="top"><div><small>ANDERSWELT &nbsp; / &nbsp; FELSLABOR</small><h1>Longhouse corner bond</h1></div>
+<nav aria-label="View"><button data-img="Kante">Outer corner</button><button data-img="Portal">Door reveal</button><button data-img="Fern">Distant gate</button></nav>
+<button id="toggle" type="button" aria-pressed="false" aria-controls="compare"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="1"/><path d="M10 1v18M6 8l-2 2 2 2M14 8l2 2-2 2"/></svg><span>Overlay</span></button>
+<a href="Felslabor.html?studie=plan&amp;profil=langhaus&amp;cam=-5.65,1.6,4.35,-4.12,1.46,2.87#wall">Open in 3D ↗</a></div>
+<main></main>
+<section id="compare" aria-label="Detail levels overlaid" hidden>
+ <div id="choices">
+  <label><span>Left</span><select id="left" aria-label="Left level"></select></label>
+  <button type="button" id="swap" title="Swap sides" aria-label="Swap sides">⇄</button>
+  <label><select id="right" aria-label="Right level"></select><span>Right</span></label>
+ </div>
+ <div id="wipe"><input id="line" type="range" min="0" max="100" step="0.5" value="50" aria-label="Move divider"><i aria-hidden="true"></i></div>
+ <p>Drag the divider or use the arrow keys.</p>
+</section>
+<footer><p>Four fixed levels from one camera. Counts are per shaped stone. Auto mode uses coarser levels as distance increases.</p>
+<a href="Ansichten.html#Ecklinks">Compare images ↗</a> <a href="Bauplatz.html">Site ↗</a> <a href="Bauplatz-Pruefung.md">Tests and costs ↗</a></footer>
+<script>
+const grid=document.querySelector('main')
+const cameras={
+ Kante:[-5.65,1.6,4.35,-4.12,1.46,2.87],
+ Portal:[-2.25,1.58,4.35,-.74,1.34,2.82],
+ Fern:[-2.61,1.6,11.86,-.88,1.15,2.79]
+}
+const $=id=>document.getElementById(id)
+const counts=[64,44,28,12],toggle=$('toggle'),compare=$('compare'),line=$('line')
+const left=$('left'),right=$('right'),wipe=$('wipe')
+const views=[...document.querySelectorAll('button[data-img]')]
+for(const sel of [left,right])counts.forEach((v,i)=>sel.add(new Option('L'+i+' · '+v+' triangles',i)))
+let current='Kante',split=false,a=0,b=2
+function cut(){
+ wipe.style.setProperty('--cut',line.value+'%')
+ line.setAttribute('aria-valuetext',line.value+' % for L'+a+', remainder for L'+b)
+}
+function update(){
+ const root='bilder/Eckstufen/'+current
+ const camera=cameras[current]
+ document.querySelector('.top a').href='Felslabor.html?studie=plan&profil=langhaus&cam='+camera.join(',')+'#wall'
+ for(const el of views)el.setAttribute('aria-pressed',el.dataset.img===current)
+ toggle.setAttribute('aria-pressed',String(split))
+ toggle.querySelector('span').textContent=split?'Four levels':'Overlay'
+ grid.hidden=split
+ compare.hidden=!split
+ for(const el of [grid,compare])el.classList.toggle('far',current==='Fern')
+ if(split){
+  left.value=String(a);right.value=String(b)
+  if(!wipe.querySelector('img'))wipe.insertAdjacentHTML('afterbegin','<img><img>')
+  const imgs=wipe.querySelectorAll('img')
+  for(const [i,n] of [b,a].entries()){
+   imgs[i].alt=(i?'Left':'Right')+' · L'+n
+   imgs[i].src=root+n+'.jpg'
+  }
+  cut()
+ }else if(grid.dataset.pose!==current){
+  grid.dataset.pose=current
+  grid.replaceChildren()
+  for(const [i,n] of counts.entries()){
+   const f=document.createElement('figure'),url=root+i+'.jpg'
+   f.innerHTML='<a href="'+url+'"><img alt="Detailstufe '+i+'" src="'+url+'"></a><figcaption><strong>L'+i+'</strong>'+n+' triangles</figcaption>'
+   if(current==='Fern')f.querySelector('img').style.aspectRatio='340 / 325'
+   grid.append(f)
+  }
+ }
+}
+function apply(){
+ const hash='#'+current+(split?'-'+a+b:'')
+ try{history.replaceState(null,'',hash)}catch{if(location.hash!==hash)location.hash=hash}
+ update()
+}
+function restore(){
+ const match=/^#(Kante|Portal|Fern)(?:-([0-3])([0-3]))?$/.exec(location.hash)
+ current=match?.[1]||'Kante';split=!!match?.[2]&&match[2]!==match[3]
+ if(split){a=Number(match[2]);b=Number(match[3])}
+ update()
+}
+for(const el of views)el.onclick=()=>{current=el.dataset.img;apply()}
+toggle.onclick=()=>{split=!split;apply()}
+left.onchange=()=>{if(+left.value===b)b=a;a=+left.value;apply()}
+right.onchange=()=>{if(+right.value===a)a=b;b=+right.value;apply()}
+$('swap').onclick=()=>{[a,b]=[b,a];apply()}
+line.oninput=cut
+window.addEventListener('hashchange',restore)
+restore()
+</script></body></html>

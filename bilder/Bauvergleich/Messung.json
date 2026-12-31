@@ -1,0 +1,1738 @@
+[
+  {
+    "key": "fachhaus",
+    "metrics": [
+      {
+        "mean": 1.218,
+        "p95": 9,
+        "over32Pct": 0.11,
+        "n": 14935
+      },
+      {
+        "mean": 1.909,
+        "p95": 10,
+        "over32Pct": 0.17,
+        "n": 14935
+      },
+      {
+        "mean": 3.328,
+        "p95": 15,
+        "over32Pct": 0.76,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 62660,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            36536
+          ],
+          [
+            "Stone trim",
+            512
+          ],
+          [
+            "Timberwork",
+            25612
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 10078,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            4868
+          ],
+          [
+            "Stone trim",
+            96
+          ],
+          [
+            "Timberwork",
+            5114
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 5932,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            720
+          ],
+          [
+            "Stone trim",
+            96
+          ],
+          [
+            "Timberwork",
+            5114
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 1310720,
+        "blend": 0.41384558488848344
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Timberwork",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Timberwork",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 107,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Timberwork",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 51,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 62660,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Timberwork",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 15062780,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 15.241702258050113,
+      "origin": [
+        0.06862664222717285,
+        2.9284144020080567,
+        0.12066614627838135
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 797
+    },
+    "az": -19,
+    "alt": 14
+  },
+  {
+    "key": "flussmauer",
+    "metrics": [
+      {
+        "mean": 0.944,
+        "p95": 5,
+        "over32Pct": 0.71,
+        "n": 14935
+      },
+      {
+        "mean": 0.924,
+        "p95": 6,
+        "over32Pct": 0.11,
+        "n": 14935
+      },
+      {
+        "mean": 1.176,
+        "p95": 9,
+        "over32Pct": 0.07,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 15956,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            14036
+          ],
+          [
+            "Stone trim",
+            1920
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 2066,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            1706
+          ],
+          [
+            "Stone trim",
+            360
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 534,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            172
+          ],
+          [
+            "Stone trim",
+            360
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 0.41384558488848433
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 106.99999999999996,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 51,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 15956,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 5274644,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 10.935964725711237,
+      "origin": [
+        -0.3831923007965088,
+        0.7415034398436546,
+        0.543958842754364
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 481
+    },
+    "az": 12,
+    "alt": 14
+  },
+  {
+    "key": "bergfried",
+    "metrics": [
+      {
+        "mean": 4.946,
+        "p95": 31,
+        "over32Pct": 4.69,
+        "n": 14935
+      },
+      {
+        "mean": 4.417,
+        "p95": 21,
+        "over32Pct": 1.61,
+        "n": 14935
+      },
+      {
+        "mean": 5.934,
+        "p95": 23,
+        "over32Pct": 2.25,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 82768,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            41552
+          ],
+          [
+            "Stone trim",
+            41216
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 12130,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            4402
+          ],
+          [
+            "Stone trim",
+            7728
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 8554,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            824
+          ],
+          [
+            "Stone trim",
+            7728
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 1310720,
+        "blend": 0.41384558488848344
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141.00000000000003,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 106.99999999999999,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 51.000000000000014,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 82768,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 21002308,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 16.71503993973783,
+      "origin": [
+        0.0025670528411865234,
+        4.471629325300455,
+        0.00615239143371582
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 690
+    },
+    "az": -40,
+    "alt": 14
+  },
+  {
+    "key": "well",
+    "metrics": [
+      {
+        "mean": 2.836,
+        "p95": 17,
+        "over32Pct": 1.35,
+        "n": 14935
+      },
+      {
+        "mean": 1.945,
+        "p95": 11,
+        "over32Pct": 0.19,
+        "n": 14935
+      },
+      {
+        "mean": 2.023,
+        "p95": 11,
+        "over32Pct": 0.37,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 10465,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            2880
+          ],
+          [
+            "Oak winch",
+            1124
+          ],
+          [
+            "Rope and hardware",
+            6404
+          ],
+          [
+            "Water level",
+            57
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 2649,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            540
+          ],
+          [
+            "Oak winch",
+            336
+          ],
+          [
+            "Rope and hardware",
+            1716
+          ],
+          [
+            "Water level",
+            57
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 2651,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            540
+          ],
+          [
+            "Oak winch",
+            336
+          ],
+          [
+            "Rope and hardware",
+            1716
+          ],
+          [
+            "Water level",
+            57
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 0.41384558488848433
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Oak winch",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Oak winch",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 106.99999999999999,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Oak winch",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 51,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 10465,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Oak winch",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 11627216,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 5.222898012868881,
+      "origin": [
+        0.20999997854232788,
+        1.1550076133012772,
+        0.010533809661865234
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 637
+    },
+    "az": -9,
+    "alt": 26
+  },
+  {
+    "key": "spring",
+    "metrics": [
+      {
+        "mean": 2.61,
+        "p95": 19,
+        "over32Pct": 2.14,
+        "n": 14935
+      },
+      {
+        "mean": 1.599,
+        "p95": 12,
+        "over32Pct": 0.35,
+        "n": 14935
+      },
+      {
+        "mean": 1.041,
+        "p95": 7,
+        "over32Pct": 0.22,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 3037,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            2752
+          ],
+          [
+            "Rope and hardware",
+            228
+          ],
+          [
+            "Water level",
+            57
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 765,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            516
+          ],
+          [
+            "Rope and hardware",
+            192
+          ],
+          [
+            "Water level",
+            57
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 695,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            516
+          ],
+          [
+            "Rope and hardware",
+            120
+          ],
+          [
+            "Water level",
+            57
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 0.41384558488848433
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 106.99999999999999,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 50.99999999999999,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 3037,
+        "byGroup": [
+          [
+            "Well rim",
+            0
+          ],
+          [
+            "Rope and hardware",
+            0
+          ],
+          [
+            "Water level",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136.00000000000003,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 7678476,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 5.644114816554615,
+      "origin": [
+        0.4361521005630493,
+        0.3658526409417391,
+        0.09568673372268677
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 446
+    },
+    "az": 22,
+    "alt": 14
+  },
+  {
+    "key": "ringmauer",
+    "metrics": [
+      {
+        "mean": 1.9,
+        "p95": 14,
+        "over32Pct": 1.14,
+        "n": 14935
+      },
+      {
+        "mean": 1.614,
+        "p95": 10,
+        "over32Pct": 0.29,
+        "n": 14935
+      },
+      {
+        "mean": 2.157,
+        "p95": 13,
+        "over32Pct": 0.45,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 63840,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            39328
+          ],
+          [
+            "Stone trim",
+            24512
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 8988,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            4392
+          ],
+          [
+            "Stone trim",
+            4596
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 5174,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            576
+          ],
+          [
+            "Stone trim",
+            4596
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 0.41384558488848433
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 106.99999999999997,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 50.99999999999999,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 63840,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 7982516,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 27.145628287800655,
+      "origin": [
+        -0.49718141555786133,
+        3.108062468469143,
+        -0.6666737794876099
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 496
+    },
+    "az": -30,
+    "alt": 14
+  },
+  {
+    "key": "feldhaus",
+    "metrics": [
+      {
+        "mean": 2.421,
+        "p95": 16,
+        "over32Pct": 1.5,
+        "n": 14935
+      },
+      {
+        "mean": 2.123,
+        "p95": 12,
+        "over32Pct": 0.33,
+        "n": 14935
+      },
+      {
+        "mean": 3.006,
+        "p95": 16,
+        "over32Pct": 1.08,
+        "n": 14935
+      }
+    ],
+    "samples": [
+      {
+        "desc": "L0",
+        "assets": 47156,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            38644
+          ],
+          [
+            "Stone trim",
+            8512
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "L3",
+        "assets": 5268,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            3672
+          ],
+          [
+            "Stone trim",
+            1596
+          ]
+        ],
+        "type": "mesh",
+        "views": 144,
+        "px": 141,
+        "mem": 0,
+        "blend": 0
+      },
+      {
+        "desc": "Transition",
+        "assets": 2090,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            492
+          ],
+          [
+            "Stone trim",
+            1596
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "bridge",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 0.41384558488848433
+      },
+      {
+        "desc": "Impostor",
+        "assets": 2,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 141,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Auto",
+        "assets": 2,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 106.99999999999999,
+        "mem": 1310720,
+        "blend": 1
+      },
+      {
+        "desc": "Small",
+        "assets": 2,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "depth",
+        "views": 144,
+        "px": 51,
+        "mem": 245760,
+        "blend": 1
+      },
+      {
+        "desc": "High angle",
+        "assets": 2,
+        "fullAssets": 47156,
+        "byGroup": [
+          [
+            "Wall run",
+            0
+          ],
+          [
+            "Stone trim",
+            0
+          ],
+          [
+            "Turntable",
+            2
+          ]
+        ],
+        "type": "detail",
+        "views": 144,
+        "px": 136,
+        "mem": 1310720,
+        "blend": 1
+      }
+    ],
+    "meta": {
+      "format": "anderswelt-building-atlas-1",
+      "views": 144,
+      "byteSize": 14009296,
+      "tile": 256,
+      "grid": 12,
+      "size": 3072,
+      "side": 12.03635370705345,
+      "origin": [
+        0.0021212100982666016,
+        1.3122625863179564,
+        0.006211400032043457
+      ],
+      "coverage": [
+        [
+          16,
+          -10
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          12,
+          64
+        ],
+        [
+          1,
+          90
+        ]
+      ],
+      "ms": 699
+    },
+    "az": 1,
+    "alt": 14
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "cost": [
+    {
+      "title": "New shingles",
+      "age": 0,
+      "full": 57601,
+      "view": 14946,
+      "draws": 4
+    },
+    {
+      "title": "Rain on shingles",
+      "age": 0.79,
+      "full": 62188,
+      "view": 14922,
+      "draws": 4
+    },
+    {
+      "title": "Old shingles",
+      "age": 1,
+      "full": 63577,
+      "view": 14920,
+      "draws": 4
+    },
+    {
+      "title": "Old thatch",
+      "age": 1,
+      "full": 49076,
+      "view": 9964,
+      "draws": 4
+    },
+    {
+      "title": "New thatch",
+      "age": 0,
+      "full": 49076,
+      "view": 9964,
+      "draws": 4
+    },
+    {
+      "title": "Rain on thatch",
+      "age": 0.79,
+      "full": 49076,
+      "view": 9964,
+      "draws": 4
+    }
+  ],
+  "bare": 51444
+}

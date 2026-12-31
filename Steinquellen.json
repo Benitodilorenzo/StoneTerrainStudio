@@ -1,0 +1,364 @@
+{
+  "rock_wall_09": {
+    "url": "https://polyhaven.com/a/rock_wall_09",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      1220.0000286102295,
+      1220.0000286102295
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 851595,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_09/rock_wall_09_diff_1k.jpg",
+        "md5": "e1c0c7697a6fbf17c09f247ac90da7bf"
+      },
+      "nor_gl": {
+        "size": 1184547,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_09/rock_wall_09_nor_gl_1k.jpg",
+        "md5": "44f84fd64bd802a50cabdd1475900804"
+      },
+      "Displacement": {
+        "size": 286133,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_09/rock_wall_09_disp_1k.jpg",
+        "md5": "c4eee64f7fd06b99161608a57fcd9301"
+      },
+      "arm": {
+        "size": 661599,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_09/rock_wall_09_arm_1k.jpg",
+        "md5": "c54382d89e9f4a0d9c17613bfabedc1f"
+      }
+    }
+  },
+  "rock_wall_10": {
+    "url": "https://polyhaven.com/a/rock_wall_10",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      1799.9995946884155,
+      1799.9995946884155
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 788124,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_10/rock_wall_10_diff_1k.jpg",
+        "md5": "b4e44f07aa635227734accfbeb94798a"
+      },
+      "nor_gl": {
+        "size": 1319118,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_10/rock_wall_10_nor_gl_1k.jpg",
+        "md5": "df2f22792068f1c3c0fa51c91bed7519"
+      },
+      "Displacement": {
+        "size": 266337,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_10/rock_wall_10_disp_1k.jpg",
+        "md5": "18c7226b9d12688d59ac8af958b9cf6c"
+      },
+      "arm": {
+        "size": 883407,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_10/rock_wall_10_arm_1k.jpg",
+        "md5": "ce29f0c8ef5a057d7c3cc7f936a5ad26"
+      }
+    }
+  },
+  "castle_wall_slates": {
+    "url": "https://polyhaven.com/a/castle_wall_slates",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      2500,
+      2500
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 625282,
+        "md5": "0f32f47b63c6303ba0d2c79d6672a402",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_slates/castle_wall_slates_diff_1k.jpg"
+      },
+      "nor_gl": {
+        "size": 1072473,
+        "md5": "e2909f4123b3dce0a4774de14e5f8685",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_slates/castle_wall_slates_nor_gl_1k.jpg"
+      },
+      "Displacement": {
+        "size": 198898,
+        "md5": "d1c120e24040b619474d88a41be6db52",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_slates/castle_wall_slates_disp_1k.jpg"
+      },
+      "arm": {
+        "size": 298965,
+        "md5": "64f46720879286eb74fa194210910640",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_slates/castle_wall_slates_arm_1k.jpg"
+      }
+    }
+  },
+  "castle_wall_varriation": {
+    "url": "https://polyhaven.com/a/castle_wall_varriation",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      2000,
+      2000
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 619014,
+        "md5": "1c02942823ee45f6fe7fd030f52ecde2",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_varriation/castle_wall_varriation_diff_1k.jpg"
+      },
+      "nor_gl": {
+        "size": 970942,
+        "md5": "45d5fee27cf3b2884c56a7a5b3c46c6d",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_varriation/castle_wall_varriation_nor_gl_1k.jpg"
+      },
+      "Displacement": {
+        "size": 187840,
+        "md5": "652562b65c1ed7b34dedb3d5d5e7b5f4",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_varriation/castle_wall_varriation_disp_1k.jpg"
+      },
+      "arm": {
+        "size": 241430,
+        "md5": "0dd8e0a5e22baaa4ee31c83583e3724c",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_wall_varriation/castle_wall_varriation_arm_1k.jpg"
+      }
+    }
+  },
+  "rock_wall_04": {
+    "url": "https://polyhaven.com/a/rock_wall_04",
+    "authors": {
+      "Dario Barresi": "Processing ",
+      "Charlotte Baglioni": "Photography"
+    },
+    "license": "CC0",
+    "dimensions": [
+      2269.9999809265137,
+      2269.9999809265137
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 834671,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_04/rock_wall_04_diff_1k.jpg",
+        "md5": "fa689bbff3fbc253997280ec884b7cff"
+      },
+      "nor_gl": {
+        "size": 1149481,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_04/rock_wall_04_nor_gl_1k.jpg",
+        "md5": "e2e071c925167140ae6ef0ff3916e936"
+      },
+      "Displacement": {
+        "size": 373617,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_04/rock_wall_04_disp_1k.jpg",
+        "md5": "52f0be76ae0b778e4f747d798d21f02e"
+      },
+      "arm": {
+        "size": 732963,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_wall_04/rock_wall_04_arm_1k.jpg",
+        "md5": "ad5f569d73685e0d6ef08e4c86d20a60"
+      }
+    }
+  },
+  "weathered_brown_planks": {
+    "url": "https://polyhaven.com/a/weathered_brown_planks",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "license": "CC0",
+    "dimensions": [
+      1799.9999523162842,
+      1799.9999523162842
+    ],
+    "channels": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+        "size": 226049,
+        "md5": "e2fbdf7ed402e272e33e3f7ba707cf69"
+      },
+      "nor_gl": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg",
+        "size": 223250,
+        "md5": "1180a2ce3566529b25128252e02bd049"
+      }
+    }
+  },
+  "thatch_roof_angled": {
+    "url": "https://polyhaven.com/a/thatch_roof_angled",
+    "authors": {
+      "Rob Tuytel": "Processing",
+      "Dimitrios Savva": "Photography"
+    },
+    "license": "CC0",
+    "dimensions": [
+      539.9999618530273,
+      539.9999618530273
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 860319,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/thatch_roof_angled/thatch_roof_angled_diff_1k.jpg",
+        "md5": "645a32cd470a4b14aa033793d0e7aa83"
+      },
+      "nor_gl": {
+        "size": 1278796,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/thatch_roof_angled/thatch_roof_angled_nor_gl_1k.jpg",
+        "md5": "eaa0da45ad5ce3fdb664be4202943fdf"
+      }
+    }
+  },
+  "marble_cliff_06": {
+    "url": "https://polyhaven.com/a/marble_cliff_06",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      8140.669822692871,
+      8140.56396484375
+    ],
+    "channels": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_06/marble_cliff_06_diff_1k.jpg",
+        "md5": "ec48fed2c231b340f536ca492bc342ee",
+        "size": 979683
+      },
+      "nor_gl": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_06/marble_cliff_06_nor_gl_1k.jpg",
+        "md5": "012151f478e22bf48da666fe3b052304",
+        "size": 980373
+      },
+      "Displacement": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_06/marble_cliff_06_disp_1k.jpg",
+        "md5": "7eee817f716c06e954c6acd2107f6a16",
+        "size": 231762
+      }
+    }
+  },
+  "aerial_rocks_04": {
+    "url": "https://polyhaven.com/a/aerial_rocks_04",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      80000,
+      80000
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 841479,
+        "md5": "7ca11c8d520150d14c193056420ac086",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_diff_1k.jpg"
+      },
+      "nor_gl": {
+        "size": 1242717,
+        "md5": "ba53584e58dcb1c43eb2435465dfa13d",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_nor_gl_1k.jpg"
+      }
+    }
+  },
+  "rock_face_04": {
+    "url": "https://polyhaven.com/a/rock_face_04",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      2000,
+      2000
+    ],
+    "channels": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face_04/rock_face_04_diff_1k.jpg",
+        "md5": "4f125d5914b417c740ad798a5803cb7f",
+        "size": 954689
+      },
+      "nor_gl": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face_04/rock_face_04_nor_gl_1k.jpg",
+        "md5": "970fb920f2a55fb5e9389685efadcf74",
+        "size": 1152864
+      }
+    }
+  },
+  "mossy_rock": {
+    "url": "https://polyhaven.com/a/mossy_rock",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      3000,
+      3000
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 1124438,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_rock/mossy_rock_diff_1k.jpg",
+        "md5": "a57fbbf55269eb64f8d40708fe3af26c"
+      }
+    }
+  },
+  "rough_wood": {
+    "url": "https://polyhaven.com/a/rough_wood",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      500,
+      500
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 2223327,
+        "md5": "f5f9c55696f047ceaa49dc97c5aa5526",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_diff_2k.jpg"
+      },
+      "nor_gl": {
+        "size": 2520021,
+        "md5": "62594f2d00eb246581b9d4fde30209f1",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_nor_gl_2k.jpg"
+      },
+      "Displacement": {
+        "size": 134691,
+        "md5": "761ebb34418e43b3a91ede31461c1ffc",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_disp_1k.jpg"
+      },
+      "arm": {
+        "size": 137749,
+        "md5": "3879ef7144ffa11e43e504e590ccf1d7",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_arm_1k.jpg"
+      }
+    }
+  },
+  "clay_plaster": {
+    "url": "https://polyhaven.com/a/clay_plaster",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "license": "CC0",
+    "dimensions": [
+      1999.9996423721313,
+      1999.9996423721313
+    ],
+    "channels": {
+      "Diffuse": {
+        "size": 354209,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_plaster/clay_plaster_diff_1k.jpg",
+        "md5": "aab6ac83dcf134a370279825de143c26"
+      },
+      "nor_gl": {
+        "size": 784921,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_plaster/clay_plaster_nor_gl_1k.jpg",
+        "md5": "82e9cc526a00b3b8fddf7e43c40bdb38"
+      }
+    }
+  }
+}

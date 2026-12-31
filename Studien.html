@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anderswelt · Felslabor studies</title>
+<style>
+*{box-sizing:border-box}html{background:#101715;color:#ece9d9;font:15px/1.53 system-ui,sans-serif;scroll-padding-top:7rem}
+body{margin:auto;padding:0 clamp(16px,4.6vw,82px);max-width:1760px}
+a{color:inherit;text-decoration:none}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{height:76px;border-bottom:1px solid #35443e}
+.brand{font:23px Georgia,serif;letter-spacing:-.3px}.brand span{color:#d9bd8c;margin-right:10px}
+small,.small{font:650 11px/1.4 system-ui;letter-spacing:1.9px;text-transform:uppercase;color:#dab984}
+main{display:grid;grid-template-columns:1fr 1.65fr;align-items:center;gap:5%;padding:38px 0}
+h1,h2{font:normal clamp(38px,4.6vw,78px)/1.01 Georgia,serif;margin:16px 0;letter-spacing:-.033em}
+p{margin:8px 0 16px;color:#b8c5bd}
+main p{max-width:39ch;font-size:clamp(15px,1.2vw,19px);margin:18px 0 28px}
+.button{background:#e5c694;color:#121e1b;display:inline-block;padding:12px 19px;font-weight:650;font-size:14px;border-radius:4px}
+.button:hover{background:#f9deb1}
+img{display:block;width:100%;height:auto;border-radius:5px}
+.photo{position:relative;display:block}
+.photo:after{content:"↗";position:absolute;right:9px;bottom:9px;opacity:0;background:#e5c694;color:#162120;border-radius:3px;padding:4px 10px}
+.photo:hover:after,.photo:focus:after{opacity:1}
+nav{background:#101715f7;position:sticky;z-index:3;top:0;justify-content:flex-start;border-block:1px solid #435149;padding:12px 0;gap:6px}
+button{color:#c4cfc7;background:transparent;border:0;border-radius:3px;cursor:pointer;padding:9px 14px;font-weight:600}
+button[aria-pressed=true]{color:#edd3a9;background:#2c3a34}
+button:hover{background:#26322c}
+#total{margin-left:auto;color:#a6b1a9;font-size:13px}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:23px;row-gap:36px;margin:26px 0 56px}
+article{display:flex;flex-direction:column;border-bottom:1px solid #36443b;padding-bottom:15px}
+article img{aspect-ratio:1.38;object-fit:contain;background:#18211e}
+h2{font-size:clamp(21px,1.8vw,31px);letter-spacing:-.02em;margin:19px 0 0}
+article p{font-size:14px}
+article .row{margin-top:auto;color:#e3c28c;font-size:14px}
+article .row a:hover,footer a:hover{text-decoration:underline}
+.muted{color:#92a19a}footer{padding:24px 0 44px;border-top:1px solid #405045;font-size:13px}
+footer p{max-width:79ch;margin:0}
+@media(max-width:900px){section{grid-template-columns:repeat(2,minmax(0,1fr))}main{grid-template-columns:1fr 1.25fr}#total{display:none}}
+@media(max-width:680px){section,main{grid-template-columns:1fr}main{gap:20px;padding:24px 0}main p{margin:10px 0 18px}nav{gap:1px}button{padding:8px}header{height:auto;padding:13px 0}header small{font-size:9px}}
+</style></head>
+<body>
+<header><div class="brand"><span>△</span>Anderswelt</div><small>World Tree &nbsp; / &nbsp; Felslabor</small></header>
+<main><div><small>Workshop · WebGPU</small>
+<h1>From boulder to house wall</h1>
+<p>Draw a plan, rotate the house on a slope and add doors and windows directly to the wall. Sculpt paths, hollows and footprints on the site.</p>
+<div class="row" style="justify-content:flex-start;gap:14px"><a class="button" href="./Bauplatz.html">Open site &nbsp; ↗</a><a href="./Werkstattvergleich.html">Workshop comparison ↗</a><a href="./Eckvergleich.html">Corner comparison ↗</a><a href="./Ansichten.html">Before and after ↗</a></div></div>
+<a class="photo" href="./Bauplatz.html?entwurf=anger"><img src="./bilder/Bauplatz/Anger.jpg" alt="Timber house with a draw well and a curved river stone wall on the village green"></a></main>
+<nav aria-label="Filter studies"><span id="total"></span></nav>
+<section id="bilder"></section>
+<footer><p>These captures come from the local lab. Models open in the same window. Save your changes as a recipe before leaving. Coastal water appears in previews only. Enable distant wall instances in the masonry study.</p><a href="./Bauplatz.md">Mouse controls ↗</a><a href="./Agenten.md">Agents ↗</a><a href="./bilder/Bauvergleich/Direkt.png">Impostors ↗</a><a href="./Bauplan.md">Sketches ↗</a><a href="./Landschaft.md">Technical notes ↗</a></footer>
+<script>
+const groups={all:'All',hof:'Site',wall:'Masonry',cliff:'Steep slopes',ground:'Ground',draw:'Freeform',rock:'Rock types'}
+const cards=[
+ ['hof','hof','Bauplatz/Hof','Mill yard','Click the house and drag a corner. In plan view, drag the curved arrow to rotate it.'],
+ ['wall','plan&profil=flussmauer','RundFinal/Flussmauer','River stone wall','Wide coping stones alternate with upright fillers. Inspect the joints from a low angle.'],
+ ['cliff','coast&profil=brandungstor','Brandungstor/Bogenmeer','Sea arch','An arch cuts through the headland. Orbit to see the back.'],
+ ['wall','plan&profil=fachhaus','Felsverlauf/Schaenke','The old inn','Open shutters, recessed wooden pegs and old oak with exposed end grain.'],
+ ['wall','plan&profil=bergfried','Wehrmauer/Turm','Watchtower','An arched passage and arrow slits beneath a continuous battlement.'],
+ ['wall','well','Brunnen/Winde','Draw well','Inspect the rim, coiled rope, spindle and bucket from above.'],
+ ['hof','reet','Werkstatt/Reetkate','Reedbank','Thatch on a timber house. Adjust roof age and inspect the eaves at eye level.'],
+ ['hof','ruine','Werkstatt/AmBrunnen','The Old Well','Select the gable wall and choose Rebuild under Ruin. Then cut a new breach.'],
+ ['hof','anger','Bauplatz/Anger','The Old Green','Three footprints cross the damp path. The wall follows the bend on the right.'],
+ ['wall','plan&profil=ringmauer','Wehrmauer/Burgtor','Curtain wall','Change merlon height and spacing or turn to inspect the wall walk.'],
+ ['cliff','coast&profil=rippen','Felsverlauf/Aufbruch','Folded quartzite','The beds break into offset slabs.'],
+ ['wall','plan&profil=fachhof','Felsverlauf/Walm','Toll house','Cross braces and a pyramid roof on a compact footprint.'],
+ ['cliff','shelter','Grat/Felsdach','Sandstone overhang','A narrow path fits beneath the projecting ledge.'],
+ ['wall','plan&profil=fischerhuette','Geschiebe/Fischerhuette','Fishing hut','Large rounded fieldstones with small wedges in the gaps.'],
+ ['cliff','coast&profil=vulkan','Felsverlauf/Lava','Volcanic coast','Fractured rhyolite beds with a wave-cut waterline.'],
+ ['wall','spring','Brunnen/Quellbrunnen','Spring well','A low, partly collapsed well rim. Moisture collects in the shadows of the stones.'],
+ ['cliff','arete','Felsverlauf/Grat','Granite ridge','Overlapping ribs of rock form the flank.'],
+ ["wall","plan&profil=feldhaus","feldhaus","Fieldstone house","Interlocking fieldstones, low windows and broad lintels. Switch between outside, inside and overhead views."],
+ ["cliff","coast&profil=saulen","Felsverlauf/Basalt","Columnar basalt","Follow the tilted groups at the waterline. The columns break at different heights."],
+ ["wall","plan&profil=hofmauer","hofmauer","Pasture wall","Sloping capstones cast shadows along the field boundary."],
+ ["wall","plan&profil=langhaus","langhaus","Longhouse","Open stone gables expose the wall tops and interior surfaces."],
+ ["cliff","coast&profil=karst","Felsverlauf/Karst","Limestone cliff","Damp channels and trailing plants line the ledges."],
+ ["wall","plan&profil=kuestenhof","kuestenhof","Coastal farmhouse","Low eaves, small openings and thin slate courses."],
+ ["cliff","coast&profil=kreide","Felsverlauf/Kreide","Chalk coast","Turf ends at the pale cliff face. The ridge slopes down to the next cove."],
+ ["wall","plan&profil=bergtor","bergtor","Mountain gate","Drag the gold points to adjust wall height. Inspect the wedge stones around the arch."],
+ ["cliff","coast&profil=baenke","Felsverlauf/Abbruch","Slate beds","Exposed bedding and narrow ledges cut across the face."],
+ ["wall","plan&profil=kalkhof","kalkhof","Courtyard house","Thin limestone courses, tall windows and an arched doorway."],
+ ["cliff","coast&profil=nadeln","nadeln","Sandstone pillars","Vertical fractures split the wooded ridge into towers."],
+ ["wall","plan&profil=quellhof","quellhof","Spring courtyard","The yard steps back behind the passage. The broken wall follows six corner heights."],
+ ["wall","plan","Wohnhaus","Custom plan","Draw with a pen or mouse. Place openings on the wall and export the plan as JSON."],
+ ["wall","plan&profil=mauerzug","mauerzug","Arched wall","A round window and arch share the tallest of four sections. Try a different masonry bond."],
+ ['wall','house','Haus','Garden facade','Gneiss and dark joints in raking light. Choose Detail to inspect the small window.'],
+ ['wall','ruin','Rundfenster','Overgrown ruin','Wedge stones frame a round opening beside a small arch. Plants follow the broken edge.'],
+ ['cliff','coast','riss','Gneiss coast','View the slope in raking light. Setback changes the angle above the water.'],
+ ['draw','free','Kontur','Rock arch','Edit the outline with the pen or load masks for up to three views.'],
+ ['ground','meadow','Wiese','Meadow','A worn path crosses gentle slopes.'],
+ ['ground','forest','Buchenlaub','Forest floor','Shift-drag to press into the soil between deadwood and ferns.'],
+ ['cliff','gorge','Felsverlauf/Wand','Overgrown gorge','Basalt with overhangs, damp channels and plants on the ledges.'],
+ ['cliff','escarpment','Felsverlauf/Steilhang','Dipping strata','Slate forms thinner beds. Change the rock type while keeping the seed.'],
+ ['wall','gate','Stichprobe-gate','Arch','A passage with deep reveals and an arch of Elbe sandstone.'],
+ ['wall','dry','Stichprobe-dry','Dry stone wall','A curving wall of thin slate courses.'],
+ ['wall','rubble','Stichprobe-rubble','Rubble wall','Adjust stone size and weathering to change the masonry.'],
+ ['wall','house','Hundert','100 walls','On the house facade, enable “100 walls · Far model”. All variants share the same geometry.'],
+ ['ground','leaves','Stichprobe-leaves','Autumn leaves','Leaves and twigs follow the surface.'],
+ ['ground','field','Felsverlauf/Acker','Plowed field','Seedlings grow between broken furrows and clods.'],
+ ['ground','earth','Stichprobe-earth','Brown earth','Compare gentle hills with a rougher surface.'],
+ ['ground','clay','Stichprobe-clay','Clay and mud','Compare pressing the soil with adding moisture.'],
+ ['ground','sand','Felsverlauf/Flusssand','River sand','Use Raise to draw a shallow sandbank.'],
+ ['ground','snow','Spuren','Powder snow','Create a trail and select Detail. Footprints change the surface height.'],
+ ...[['basalt','Basalt','Column'],['slate','Slate','Broken slab'],['gneiss','Gneiss','Forest boulder'],['chalk','Chalk','Steep bank'],['rhyolite','Rhyolite','Scree'],['quartzite','Quartzite','Pale boulder'],['tuff','Volcanic tuff','Slope'],['dolomite','Dolomite','Rock spur']].map(([key,title,desc])=>['rock',key,'Stein-'+key,title,desc+' · New rock variant in the rock lab.'])
+]
+const nav=document.querySelector('nav'),wrap=document.querySelector('section'),total=document.querySelector('#total')
+for(const [id,title] of Object.entries(groups)){
+ const btn=document.createElement('button');btn.textContent=title;btn.dataset.group=id
+ btn.onclick=()=>{show(id);nav.scrollIntoView({block:'start'})}
+ nav.insertBefore(btn,total)
+}
+function show(group){
+ wrap.replaceChildren()
+ for(const b of nav.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.group===group))
+ for(const [g,s,f,t,desc] of cards){
+  if(group!=='all'&&g!==group)continue
+  const card=document.createElement('article')
+  const src='./bilder/'+f+'.jpg',link=g==='hof'?({reet:'./Reethof.html',ruine:'./Ruine.html',anger:'./Bauplatz.html?entwurf=anger'}[s]||'./Bauplatz.html'):g==='rock'?'./Felslabor.html?gestein='+s:'./Felslabor.html?studie='+s+'#'+g
+  card.innerHTML='<a class="photo" href="'+src+'"><img loading="lazy" src="'+src+'" alt="'+t+'"></a><h2>'+t+'</h2><p>'+desc+'</p><div class="row"><a href="'+link+'">Open in 3D ↗</a><a class="muted" href="'+src+'">Original image</a></div>'
+  wrap.append(card)
+ }
+ total.textContent=wrap.children.length+' captures'
+}
+show('all')
+</script></body></html>

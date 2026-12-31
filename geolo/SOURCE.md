@@ -1,0 +1,3 @@
+GeoloJS 0.4.0 by Max Liebscher, MIT, [upstream](https://github.com/maxliebscher/GeoloJS/tree/d38f4ffe668a8fba8365d0889eda968bedc059d1).
+
+Geometry-only subset of the source tree with LF line endings. Local change in fragment.js exposes the existing topology(n) function for sampling welded nested LODs and returns the computed radial bounds for fixed material coordinates. See LICENSE. The field module derives from threejs-procedural-rocks-cliffs by the same author under the same license. No third-party scans or demo materials are included. Anderswelt calls piece() from outcrops.js at world creation. No separate renderer or network dependency.

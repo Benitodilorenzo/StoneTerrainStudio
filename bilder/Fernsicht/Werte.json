@@ -1,0 +1,662 @@
+[
+  {
+    "name": "Geometry",
+    "px": 715,
+    "az": -36,
+    "alt": 21,
+    "lock": 0,
+    "triangles": 51568,
+    "view": {
+      "distance": 22.87949843952209,
+      "extent": 715.0000000000001,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 0,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Image",
+    "px": 715,
+    "az": -36,
+    "alt": 21,
+    "lock": -2,
+    "triangles": 2,
+    "view": {
+      "distance": 22.87949843952209,
+      "extent": 715.0000000000001,
+      "blend": 1,
+      "state": "detail",
+      "direction": 108,
+      "bytes": 1310720,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Top view",
+    "px": 558,
+    "az": 90,
+    "alt": 81,
+    "lock": -2,
+    "triangles": 2,
+    "view": {
+      "distance": 29.31692004347365,
+      "extent": 558,
+      "blend": 1,
+      "state": "detail",
+      "direction": 143,
+      "bytes": 1310720,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Distant geometry",
+    "px": 146,
+    "az": -14,
+    "alt": 8,
+    "lock": 0,
+    "triangles": 51568,
+    "view": {
+      "distance": 112.04685879628971,
+      "extent": 146,
+      "blend": 0,
+      "state": "mesh",
+      "direction": -1,
+      "bytes": 1310720,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 0,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Transition",
+    "px": 146,
+    "az": -14,
+    "alt": 8,
+    "lock": -1,
+    "triangles": 6018,
+    "view": {
+      "distance": 112.04685879628971,
+      "extent": 146,
+      "blend": 0.2765134274010014,
+      "state": "bridge",
+      "direction": 83,
+      "bytes": 1310720,
+      "patchSize": 256,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 2,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Distant image",
+    "px": 146,
+    "az": -14,
+    "alt": 8,
+    "lock": -2,
+    "triangles": 2,
+    "view": {
+      "distance": 112.04685879628971,
+      "extent": 146,
+      "blend": 1,
+      "state": "detail",
+      "direction": 83,
+      "bytes": 1310720,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 2,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Far",
+    "px": 86,
+    "az": 6,
+    "alt": 6,
+    "lock": -1,
+    "triangles": 2,
+    "view": {
+      "distance": 190.21908586346856,
+      "extent": 86,
+      "blend": 1,
+      "state": "detail-depth",
+      "direction": 17,
+      "bytes": 1556480,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 2,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Center",
+    "px": 71,
+    "az": 306,
+    "alt": 4,
+    "lock": -1,
+    "triangles": 2,
+    "view": {
+      "distance": 230.40621667969427,
+      "extent": 71.00000000000001,
+      "blend": 1,
+      "state": "detail-depth",
+      "direction": 47,
+      "bytes": 1556480,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 2,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Far",
+    "px": 24,
+    "az": 17,
+    "alt": 3,
+    "lock": -1,
+    "triangles": 2,
+    "view": {
+      "distance": 681.6183910107624,
+      "extent": 24,
+      "blend": 1,
+      "state": "depth-card",
+      "direction": 18,
+      "bytes": 286720,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 2,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  },
+  {
+    "name": "Horizon",
+    "px": 18,
+    "az": 33,
+    "alt": 1,
+    "lock": -1,
+    "triangles": 2,
+    "view": {
+      "distance": 908.8245213476831,
+      "extent": 18,
+      "blend": 1,
+      "state": "card",
+      "direction": 19,
+      "bytes": 40960,
+      "patchSize": 0,
+      "progress": 144,
+      "status": "",
+      "pending": false,
+      "bridgeCaptures": 2,
+      "atlas": {
+        "format": "anderswelt-building-atlas-1",
+        "views": 144,
+        "byteSize": 15213212,
+        "tile": 256,
+        "grid": 12,
+        "size": 3072,
+        "side": 15.10031185595313,
+        "origin": [
+          0.06862545013427734,
+          2.9212403869628907,
+          0.12138402462005615
+        ],
+        "coverage": [
+          [
+            16,
+            -10
+          ],
+          [
+            36,
+            0
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            20,
+            43
+          ],
+          [
+            12,
+            64
+          ],
+          [
+            1,
+            90
+          ]
+        ],
+        "ms": 1682
+      }
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "kind": "wall",
+  "points": [
+    [
+      -5,
+      0,
+      1.3
+    ],
+    [
+      -2,
+      1,
+      2.9
+    ],
+    [
+      2,
+      1,
+      2.9
+    ],
+    [
+      5,
+      -1,
+      1.6
+    ]
+  ],
+  "height": 2.9,
+  "thickness": 0.54,
+  "seed": 518,
+  "rock": "gneiss",
+  "bond": "field",
+  "trim": "stone",
+  "coping": true,
+  "block": 0.36,
+  "moss": 0.44,
+  "wear": 0.64,
+  "openings": [
+    {
+      "kind": "arch",
+      "edge": 1,
+      "at": 2,
+      "width": 1.55,
+      "height": 2.25
+    }
+  ]
+}

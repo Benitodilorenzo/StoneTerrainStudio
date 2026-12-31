@@ -1,0 +1,812 @@
+[
+  {
+    "name": "LOD",
+    "px": 164,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "bridge",
+      "mesh",
+      "bridge"
+    ],
+    "counts": [
+      3422,
+      3420,
+      3422
+    ],
+    "views": [
+      81,
+      -1,
+      81
+    ],
+    "avg": 0.4015459428073741,
+    "max": 25,
+    "hot": 82,
+    "repeat": 0.0035201045144433152,
+    "seen": 0.6450258866792471,
+    "core": 1287
+  },
+  {
+    "name": "LOD",
+    "px": 112,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "detail",
+      "bridge",
+      "detail"
+    ],
+    "counts": [
+      2,
+      3422,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.00933620601210629,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0.005924899969221299,
+    "seen": 0.6455832563865805,
+    "core": 621
+  },
+  {
+    "name": "LOD",
+    "px": 87,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "detail-depth",
+      "detail",
+      "detail-depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.015822917981736313,
+    "max": 13,
+    "hot": 1,
+    "repeat": 0.007153978874721205,
+    "seen": 0.6470563481041955,
+    "core": 396
+  },
+  {
+    "name": "LOD",
+    "px": 57,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "depth",
+      "detail-depth",
+      "depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.03485588432442785,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0.015033994063008715,
+    "seen": 0.6410035430431869,
+    "core": 168
+  },
+  {
+    "name": "LOD",
+    "px": 35,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "depth-card",
+      "depth",
+      "depth-card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.046262478694911124,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0.017531044558071585,
+    "seen": 0.6216216216216216,
+    "core": 64
+  },
+  {
+    "name": "LOD",
+    "px": 22,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "card",
+      "depth-card",
+      "card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.13541666666666666,
+    "max": 18,
+    "hot": 2,
+    "repeat": 0.052662037037037035,
+    "seen": 0.6221064814814815,
+    "core": 25
+  },
+  {
+    "name": "Direction",
+    "px": 146,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "bridge",
+      "bridge",
+      "bridge"
+    ],
+    "counts": [
+      3422,
+      3422,
+      3422
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.019935476016557097,
+    "max": 14,
+    "hot": 10,
+    "repeat": 0.0051588750913075234,
+    "seen": 0.6471116386656928,
+    "core": 1015
+  },
+  {
+    "name": "Direction",
+    "px": 92,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "detail",
+      "detail",
+      "detail"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.011732307228006639,
+    "max": 9,
+    "hot": 0,
+    "repeat": 0.005960464765353855,
+    "seen": 0.6433529500528142,
+    "core": 437
+  },
+  {
+    "name": "Direction",
+    "px": 48,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "depth",
+      "depth",
+      "depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.032266666666666666,
+    "max": 15,
+    "hot": 1,
+    "repeat": 0.017333333333333333,
+    "seen": 0.6316,
+    "core": 99
+  },
+  {
+    "name": "Direction",
+    "px": 20,
+    "az": -33,
+    "el": 11,
+    "stages": [
+      "card",
+      "card",
+      "card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      81,
+      81,
+      81
+    ],
+    "avg": 0.05647382920110193,
+    "max": 7,
+    "hot": 0,
+    "repeat": 0.03856749311294766,
+    "seen": 0.6122589531680441,
+    "core": 25
+  },
+  {
+    "name": "LOD",
+    "px": 164,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "bridge",
+      "mesh",
+      "bridge"
+    ],
+    "counts": [
+      3422,
+      3420,
+      3422
+    ],
+    "views": [
+      118,
+      -1,
+      118
+    ],
+    "avg": 0.33894614602990275,
+    "max": 37,
+    "hot": 28,
+    "repeat": 0,
+    "seen": 1,
+    "core": 1287
+  },
+  {
+    "name": "LOD",
+    "px": 112,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "detail",
+      "bridge",
+      "detail"
+    ],
+    "counts": [
+      2,
+      3422,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.0040012311480455524,
+    "max": 5,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 621
+  },
+  {
+    "name": "LOD",
+    "px": 87,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "detail-depth",
+      "detail",
+      "detail-depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.004965702983630013,
+    "max": 5,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 396
+  },
+  {
+    "name": "LOD",
+    "px": 57,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "depth",
+      "detail-depth",
+      "depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.01934310064157809,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 168
+  },
+  {
+    "name": "LOD",
+    "px": 35,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "depth-card",
+      "depth",
+      "depth-card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.024348672997321647,
+    "max": 16,
+    "hot": 1,
+    "repeat": 0,
+    "seen": 1,
+    "core": 64
+  },
+  {
+    "name": "LOD",
+    "px": 22,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "card",
+      "depth-card",
+      "card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.014467592592592593,
+    "max": 1,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 25
+  },
+  {
+    "name": "Direction",
+    "px": 146,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "bridge",
+      "bridge",
+      "bridge"
+    ],
+    "counts": [
+      3422,
+      3422,
+      3422
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.013011322132943754,
+    "max": 9,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 1015
+  },
+  {
+    "name": "Direction",
+    "px": 92,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "detail",
+      "detail",
+      "detail"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.010185604345857854,
+    "max": 8,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 437
+  },
+  {
+    "name": "Direction",
+    "px": 48,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "depth",
+      "depth",
+      "depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.029066666666666668,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 99
+  },
+  {
+    "name": "Direction",
+    "px": 20,
+    "az": 132,
+    "el": 54,
+    "stages": [
+      "card",
+      "card",
+      "card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      118,
+      118,
+      118
+    ],
+    "avg": 0.022727272727272728,
+    "max": 5,
+    "hot": 0,
+    "repeat": 0,
+    "seen": 1,
+    "core": 25
+  },
+  {
+    "name": "LOD",
+    "px": 164,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "bridge",
+      "mesh",
+      "bridge"
+    ],
+    "counts": [
+      3422,
+      3420,
+      3422
+    ],
+    "views": [
+      16,
+      -1,
+      16
+    ],
+    "avg": 0.31122078676150383,
+    "max": 24,
+    "hot": 16,
+    "repeat": 0.007705520878695505,
+    "seen": 0.402017709391784,
+    "core": 1287
+  },
+  {
+    "name": "LOD",
+    "px": 112,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "detail",
+      "bridge",
+      "detail"
+    ],
+    "counts": [
+      2,
+      3422,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.012080640196983686,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0.011157279162819328,
+    "seen": 0.3781419924079204,
+    "core": 621
+  },
+  {
+    "name": "LOD",
+    "px": 87,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "detail-depth",
+      "detail",
+      "detail-depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.01557042460968733,
+    "max": 6,
+    "hot": 0,
+    "repeat": 0.011993435172326726,
+    "seen": 0.3659891427850019,
+    "core": 396
+  },
+  {
+    "name": "LOD",
+    "px": 57,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "depth",
+      "detail-depth",
+      "depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.03064253566982668,
+    "max": 21,
+    "hot": 4,
+    "repeat": 0.019630374413482716,
+    "seen": 0.3588049411088768,
+    "core": 168
+  },
+  {
+    "name": "LOD",
+    "px": 35,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "depth-card",
+      "depth",
+      "depth-card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.03214024835646457,
+    "max": 4,
+    "hot": 0,
+    "repeat": 0.029948867786705625,
+    "seen": 0.3418553688823959,
+    "core": 64
+  },
+  {
+    "name": "LOD",
+    "px": 22,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "card",
+      "depth-card",
+      "card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.11226851851851852,
+    "max": 11,
+    "hot": 2,
+    "repeat": 0.03993055555555555,
+    "seen": 0.3420138888888889,
+    "core": 25
+  },
+  {
+    "name": "Direction",
+    "px": 146,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "bridge",
+      "bridge",
+      "bridge"
+    ],
+    "counts": [
+      3422,
+      3422,
+      3422
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.014274409544679815,
+    "max": 13,
+    "hot": 1,
+    "repeat": 0.01272218164110056,
+    "seen": 0.3958028974920867,
+    "core": 1015
+  },
+  {
+    "name": "Direction",
+    "px": 92,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "detail",
+      "detail",
+      "detail"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.017315527387958354,
+    "max": 17,
+    "hot": 2,
+    "repeat": 0.013693979176097782,
+    "seen": 0.37003923343896183,
+    "core": 434
+  },
+  {
+    "name": "Direction",
+    "px": 48,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "depth",
+      "depth",
+      "depth"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.0276,
+    "max": 15,
+    "hot": 1,
+    "repeat": 0.0204,
+    "seen": 0.3526666666666667,
+    "core": 99
+  },
+  {
+    "name": "Direction",
+    "px": 20,
+    "az": 0,
+    "el": 2.4,
+    "stages": [
+      "card",
+      "card",
+      "card"
+    ],
+    "counts": [
+      2,
+      2,
+      2
+    ],
+    "views": [
+      16,
+      16,
+      16
+    ],
+    "avg": 0.046143250688705235,
+    "max": 10,
+    "hot": 0,
+    "repeat": 0.03994490358126722,
+    "seen": 0.33264462809917356,
+    "core": 25
+  }
+]

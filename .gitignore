@@ -1,0 +1,26 @@
+# Browser output and temporary builds
+/Felslabor.html
+/Felslabor.*.building
+/release/
+/dist/
+/tmp/
+/node_modules/
+/playwright-report/
+/test-results/
+/Ausgabe*/
+*.building
+*.log
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+# Private bench notes and comparison runs are excluded by npm run stage.
+/Uebergabe.md
+/rust-check.ps1
+
