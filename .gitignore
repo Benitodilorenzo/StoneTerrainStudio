@@ -1,6 +1,6 @@
 # Browser output and temporary builds
-/Felslabor.html
-/Felslabor.*.building
+/StoneTerrainStudio.html
+/StoneTerrainStudio.*.building
 /release/
 /dist/
 /tmp/

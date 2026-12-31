@@ -31,7 +31,7 @@ const main=async()=>{
    const errors=[]
    p.on('pageerror',e=>errors.push(e.message))
    p.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
-   await p.goto(new URL('Felslabor.html?studie=plan#wall',import.meta.url).href,{timeout:85000})
+   await p.goto(new URL('StoneTerrainStudio.html?studie=plan#wall',import.meta.url).href,{timeout:85000})
    await p.waitForFunction(()=>window.landschaft?.ready()==='yes',null,{timeout:80000})
    await p.evaluate(o=>landschaft.build(o),spec)
    if(corner===null)await p.click('#'+view)

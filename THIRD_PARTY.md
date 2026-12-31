@@ -1,6 +1,6 @@
 # Libraries and material sources
 
-Original Felslabor code is available under the [MIT license](LICENSE). The following libraries retain their own copyright notices. The build embeds their license texts in the offline HTML.
+Original Stone & Terrain Studio code is available under the [MIT license](LICENSE). The following libraries retain their own copyright notices. The build embeds their license texts in the offline HTML.
 
 ## Runtime
 

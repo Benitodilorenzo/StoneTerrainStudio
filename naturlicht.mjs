@@ -29,7 +29,7 @@ export function geometry(o){
 export async function scan(name,channel='Diffuse'){
  const k=name+'-'+channel
  if(cache.has(k))return cache.get(k)
- const map=await new T.TextureLoader().loadAsync('data:image/jpeg;base64,'+media[k+'.jpg'])
+ const map=await new T.TextureLoader().loadAsync(media[k+'.jpg'])
  map.wrapS=map.wrapT=T.RepeatWrapping
  if(channel==='Diffuse'||channel==='Color')map.colorSpace=T.SRGBColorSpace
  map.anisotropy=6;cache.set(k,map)

@@ -236,9 +236,12 @@ h3,summary{font-size:.92rem;letter-spacing:.125em}
 #clearSite:hover{color:#fff}
 @media(max-width:1030px){#clearSite span{display:none}#clearSite{margin:0}}
 @media(max-width:420px){#project{max-width:22vw}.actions button{padding:.19rem}.actions svg{width:1.36rem;height:1.36rem}}
+h1 em{font-style:normal;color:var(--accent)}
+@media(max-width:1320px){h1 span{display:grid;font-size:1.42rem;line-height:1.02}h1 em{font:600 .85rem/1.26 system-ui;letter-spacing:.18em;text-transform:uppercase}}
+@media(max-width:900px){h1 span{display:none}h1{gap:0}}
 </style>
 <header>
- <h1><svg viewBox="0 0 34 28" aria-hidden="true"><path d="M1 23 10 5 15 13 21 3 33 23H1Zm7 0 7-10m1 10 5-20m2 20 1-10 5 4M2 26h30"/></svg>Felslabor</h1>
+ <h1><svg viewBox="0 0 34 28" aria-hidden="true"><path d="M1 23 10 5 15 13 21 3 33 23H1Zm7 0 7-10m1 10 5-20m2 20 1-10 5 4M2 26h30"/></svg><span>Stone &amp; Terrain <em>Studio</em></span></h1>
  <button id="project" aria-expanded="false" title="Site and files"><span id="projectname">Mill yard</span><i data-icon="more"></i></button>
  <div id="projectTools" hidden>
   <label>Name<input id="rename" maxlength="48"></label>

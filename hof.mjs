@@ -12,7 +12,7 @@ import {soils} from './boden.mjs'
 import {labels} from './sorten.mjs'
 document.querySelectorAll('head style').forEach(x=>x.remove())
 document.body.innerHTML=html;document.documentElement.lang='en'
-document.title='Felslabor · Site';initIcons()
+document.title='Stone & Terrain Studio · Site';initIcons()
 const family={house:'fachhaus',wall:'flussmauer',well:'well'}
 const u={damageKind:'erase',damageRadius:.69,force:.64,selected:'stube',tool:'select',slot:0,lock:-1,template:'fachhaus',draw:'quick',snap:false,brush:'raise',bank:true,radius:1.75,stride:.625,power:.57,opening:null}
 const small=matchMedia('(max-width:940px)')

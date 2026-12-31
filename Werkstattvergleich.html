@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Workshop · Felslabor</title>
+<title>Workshop · Stone &amp; Terrain Studio</title>
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--base:#111713;--ink:#f7f2e7;--text:#b8c2b9;--gold:#edc37e;--dim:#1c261f;--line:#354039}
@@ -56,7 +56,7 @@ aside{padding-top:2px}
 footer{justify-content:space-between;border-top:1px solid var(--line);margin-top:24px;padding-top:18px;color:#a6b0a7;font-size:13px}
 @media(max-width:860px){.layout{grid-template-columns:1fr;gap:10px}#list{max-height:none;min-height:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(141px,1fr))}#list h2{grid-column:1/-1}#list button{padding:5px;font-size:13px;gap:8px}#list .mini{width:49px}.brand{font-size:19px}.label{font-size:11px;padding:3px 8px;bottom:8px}.switch button{font-size:13px;padding:6px 8px}header{height:54px}.handle{width:30px;height:30px;font-size:20px}header nav{gap:12px}footer{flex-wrap:wrap}.row{margin-bottom:9px}#before{left:8px}#after{right:8px}}
 </style>
-<header><a class="brand" href="./Studien.html"><svg viewBox="0 0 34 24"><path d="M1 14 17 2l16 10M1 21 17 9l16 10"/></svg>Felslabor</a><nav><a href="./Studien.html">Studies</a><a href="./Bauplatz.html">Site ↗</a></nav></header>
+<header><a class="brand" href="./Studien.html"><svg viewBox="0 0 34 24"><path d="M1 14 17 2l16 10M1 21 17 9l16 10"/></svg>Stone &amp; Terrain Studio</a><nav><a href="./Studien.html">Studies</a><a href="./Bauplatz.html">Site ↗</a></nav></header>
 <main><div class="layout"><section>
 <div class="row"><span id="kind" class="tag"></span><div class="pages"><button id="prev" aria-label="Previous study">←</button><span id="count"></span><button id="next" aria-label="Next study">→</button></div></div>
 <h1 id="title" aria-live="polite"></h1>
@@ -79,11 +79,11 @@ let group='Roofs'
 function add(id,title,old,now,url,detail,a='Before',b='Now'){
  studies.push({id,title,old,now,url,detail,a,b,group})
 }
-function lab(v,area='cliff'){return './Felslabor.html?studie='+v+'#'+area}
+function lab(v,area='cliff'){return './StoneTerrainStudio.html?studie='+v+'#'+area}
 add('reet','Thatched timber house','Dach/ReetNeu','Dach/ReetRegen','Reethof.html','Fresh thatch is straw-colored. Older thatch turns gray and rain streaks darken the reeds. Change the cover and roof age under Construction.','New','79% roof age')
 add('wechsel','Thatch and shingles','Dach/SchindelRegen','Dach/ReetRegen','Reethof.html','Same house and camera at 79% roof age. In this close-up test, grouped thatch surfaces used about 86% fewer roof triangles.','Shingles','Thatch')
 add('zeit','Weathered wood shingles','Dach/SchindelNeu','Dach/SchindelAlt','Bauplatz.html','Chips break up the lower edges. Dark deposits collect under the overlaps.','New','100% roof age')
-add('zelt','Pyramid roof edges','VorRework/Walm','Felsverlauf/Walm','Felslabor.html?studie=plan&profil=fachhof#wall','Rain streaks, ragged edges and weathered grain mark the shingles at the hips and eaves.')
+add('zelt','Pyramid roof edges','VorRework/Walm','Felsverlauf/Walm','StoneTerrainStudio.html?studie=plan&profil=fachhof#wall','Rain streaks, ragged edges and weathered grain mark the shingles at the hips and eaves.')
 group='Ruin'
 add('radierer','Remove a section of coping','Abbruch/Mauer','Abbruch/Radierer','Ruine.html','Drag the eraser across the wall. Each stroke cuts through both faces and the coping. Undo restores the piece.')
 add('bresche','A breach at the gate','Abbruch/Radierer','Abbruch/Bresche','Ruine.html','A push at the base opens the passage. The arch on the left remains intact. Fragments share the wall material and detail levels.','Eraser','After impact')
@@ -133,7 +133,7 @@ function pick(n){
  $('count').textContent=String(i+1).padStart(2,'0')+' / '+studies.length
  $('before').textContent=document.querySelector('[data-p="100"]').textContent=v.a
  $('after').textContent=document.querySelector('[data-p="0"]').textContent=v.b
- $('open').href=v.url;$('open').firstChild.textContent=v.url.includes('Felslabor')?'Open in lab':'Open in editor'
+ $('open').href=v.url;$('open').firstChild.textContent=v.url.includes('StoneTerrainStudio')?'Open in lab':'Open in editor'
  buttons.forEach((b,k)=>b.setAttribute('aria-current',k===i))
  const el=buttons[i],box=$('list')
  if(box.scrollHeight>box.clientHeight){

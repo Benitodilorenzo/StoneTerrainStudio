@@ -15,7 +15,7 @@ async function packPlates(){
  ctx.translate(0,side);ctx.scale(1,-1)
  for(const [i,name] of plates.entries()){
   const source=new Image()
-  source.src='data:image/jpeg;base64,'+media[name+'.jpg']
+  source.src=media[name+'.jpg']
   await source.decode()
   if(source.width!==side||source.height!==side)throw Error('Check material map resolution: '+name)
   ctx.drawImage(source,0,0)

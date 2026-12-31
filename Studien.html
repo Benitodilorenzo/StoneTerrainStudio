@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anderswelt · Felslabor studies</title>
+<title>Anderswelt · Stone &amp; Terrain Studio studies</title>
 <style>
 *{box-sizing:border-box}html{background:#101715;color:#ece9d9;font:15px/1.53 system-ui,sans-serif;scroll-padding-top:7rem}
 body{margin:auto;padding:0 clamp(16px,4.6vw,82px);max-width:1760px}
@@ -38,7 +38,7 @@ footer p{max-width:79ch;margin:0}
 @media(max-width:680px){section,main{grid-template-columns:1fr}main{gap:20px;padding:24px 0}main p{margin:10px 0 18px}nav{gap:1px}button{padding:8px}header{height:auto;padding:13px 0}header small{font-size:9px}}
 </style></head>
 <body>
-<header><div class="brand"><span>△</span>Anderswelt</div><small>World Tree &nbsp; / &nbsp; Felslabor</small></header>
+<header><div class="brand"><span>△</span>Anderswelt</div><small>World Tree &nbsp; / &nbsp; Stone &amp; Terrain Studio</small></header>
 <main><div><small>Workshop · WebGPU</small>
 <h1>From boulder to house wall</h1>
 <p>Draw a plan, rotate the house on a slope and add doors and windows directly to the wall. Sculpt paths, hollows and footprints on the site.</p>
@@ -113,7 +113,7 @@ function show(group){
  for(const [g,s,f,t,desc] of cards){
   if(group!=='all'&&g!==group)continue
   const card=document.createElement('article')
-  const src='./bilder/'+f+'.jpg',link=g==='hof'?({reet:'./Reethof.html',ruine:'./Ruine.html',anger:'./Bauplatz.html?entwurf=anger'}[s]||'./Bauplatz.html'):g==='rock'?'./Felslabor.html?gestein='+s:'./Felslabor.html?studie='+s+'#'+g
+  const src='./bilder/'+f+'.jpg',link=g==='hof'?({reet:'./Reethof.html',ruine:'./Ruine.html',anger:'./Bauplatz.html?entwurf=anger'}[s]||'./Bauplatz.html'):g==='rock'?'./StoneTerrainStudio.html?gestein='+s:'./StoneTerrainStudio.html?studie='+s+'#'+g
   card.innerHTML='<a class="photo" href="'+src+'"><img loading="lazy" src="'+src+'" alt="'+t+'"></a><h2>'+t+'</h2><p>'+desc+'</p><div class="row"><a href="'+link+'">Open in 3D ↗</a><a class="muted" href="'+src+'">Original image</a></div>'
   wrap.append(card)
  }

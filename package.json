@@ -1,5 +1,5 @@
 {
-  "name": "felslabor",
+  "name": "stone-terrain-studio",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -10,6 +10,7 @@
   },
   "scripts": {
     "build": "node build.mjs",
+    "build:web": "node paket.mjs --web",
     "test": "node pruefen.mjs",
     "test:ui": "node werkstatt-test.mjs",
     "cli": "node werkzeug.mjs",

@@ -32,7 +32,7 @@ export async function buildScene(area,onDraw){
  // The far card still has the matching caster on the auxiliary layer.
  ray.layers.enable(31)
  area.prepend(canvas);canvas.tabIndex=0;canvas.setAttribute('aria-label','3D site')
- const env=await new HDRLoader().loadAsync('data:application/octet-stream;base64,'+media['forest_slope.hdr'])
+ const env=await new HDRLoader().loadAsync(media['forest_slope.hdr'])
  env.mapping=T.EquirectangularReflectionMapping;stage.environment=env
  stage.environmentIntensity=.603
  const haze=new T.FogExp2(0xb7b9a2,.0049)

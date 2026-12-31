@@ -1,6 +1,6 @@
 import {test} from './baubrowser.mjs'
 import assert from 'node:assert/strict'
-const start=p=>p.goto(new URL('Felslabor.html',import.meta.url).href,{timeout:100000})
+const start=p=>p.goto(process.env.STUDIO_TEST_URL||new URL('StoneTerrainStudio.html',import.meta.url).href,{timeout:100000})
 await test(async({p,scene,wait,shot,stats,at})=>{
  p.setDefaultTimeout(25000)
  const click=async selector=>{await p.click(selector);await wait()}

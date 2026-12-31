@@ -13,9 +13,9 @@ import html from './atelier.html'
 import {normalize,sampleHouse,sampleWall} from './bauplan.mjs'
 document.querySelectorAll('head style').forEach(x=>x.remove())
 document.body.innerHTML=html
-document.title='Anderswelt · Landscape lab'
+document.title='Stone & Terrain Studio · Landscape tools'
 const $=id=>document.getElementById(id)
-$('openSite').onclick=()=>window.open(new URL('Felslabor.html#hof',location.href),'_blank','noopener')
+$('openSite').onclick=()=>window.open(new URL('StoneTerrainStudio.html#hof',location.href),'_blank','noopener')
 let presetEye=new URLSearchParams(location.search).get('cam')?.split(',').map(Number)
 const dom=$('lab'),scene=new T.Scene(),eye=new T.PerspectiveCamera(36,1,.012,3600)
 const key=new T.DirectionalLight(0xffe6bd,3.54),sun=new T.Vector3(),ray=new T.Raycaster()
@@ -354,7 +354,7 @@ function events(){
  for(const k of ['outside','inside','over'])$(k).onclick=()=>{side=k;joint(+$('inspectJoint').value,k)}
  $('inspectJoint').onchange=()=>joint(+$('inspectJoint').value,side)
  for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>activate(b.dataset.tab)
- $('back').onclick=()=>{location.href='./Felslabor.html#rock'}
+ $('back').onclick=()=>{location.href='./StoneTerrainStudio.html#rock'}
  $('whole').onclick=()=>view('whole');$('detail').onclick=()=>view('detail');$('eye').onclick=()=>view('eye')
  $('full').onclick=()=>{const full=document.body.classList.toggle('focus');$('full').textContent=full?'Back':'Full screen';resize()}
  document.onkeydown=e=>{if(e.key==='Escape'&&document.body.classList.contains('focus'))$('full').click()}
@@ -440,7 +440,7 @@ async function start(){
  render.toneMapping=T.ACESFilmicToneMapping;render.toneMappingExposure=1.06
  render.shadowMap.enabled=true;render.shadowMap.type=T.PCFShadowMap
  await render.init();dom.prepend(render.domElement)
- const env=await new HDRLoader().loadAsync('data:application/octet-stream;base64,'+media['forest_slope.hdr'])
+ const env=await new HDRLoader().loadAsync(media['forest_slope.hdr'])
  env.mapping=T.EquirectangularReflectionMapping;scene.environment=env
  key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.autoUpdate=false
  key.shadow.bias=-.00015;key.shadow.radius=3.1;scene.add(key,key.target)

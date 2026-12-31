@@ -37,10 +37,25 @@ async function code(){
 }
 if(existsSync('release')&&lstatSync('release').isSymbolicLink())throw Error('Check output directory.')
 mkdirSync('release',{recursive:true})
-const dest=resolve('release','Felslabor')
-if(source){
+const dest=resolve('release','StoneTerrainStudio')
+if(process.argv.includes('--web')){
+ const webRoot=resolve('dist')
+ if(existsSync(webRoot)&&lstatSync(webRoot).isSymbolicLink())throw Error('Check web output directory.')
+ mkdirSync(webRoot,{recursive:true})
+ for(const file of new Set([...common,...maps,'medien.json'])){
+  checkPath(file)
+  const dst=resolve(webRoot,file)
+  if(!dst.startsWith(webRoot+sep))throw Error(file)
+  mkdirSync(dirname(dst),{recursive:true})
+  copyFileSync(file,dst)
+ }
+ await import('./build.mjs')
+ // Preserve the same deep links in the gallery and in the offline editor.
+ write('dist/StoneTerrainStudio.html','<!doctype html><html lang="en"><meta charset="utf-8"><title>Stone &amp; Terrain Studio</title><script>location.replace("./"+location.search+location.hash)</script></html>')
+ console.log('Web editor ready in dist/')
+}else if(source){
  const files=[...new Set([...common,...await code()])].sort()
- if(existsSync(dest)&&(lstatSync(dest).isSymbolicLink()||readdirSync(dest).length))throw Error('release/Felslabor already exists. Use an empty directory for a fresh build.')
+ if(existsSync(dest)&&(lstatSync(dest).isSymbolicLink()||readdirSync(dest).length))throw Error('release/StoneTerrainStudio already exists. Use an empty directory for a fresh build.')
  files.forEach(checkPath)
  for(const file of files){
   const dst=resolve(dest,file)
@@ -51,9 +66,9 @@ if(source){
  console.log(files.length+' verified source files in '+dest)
 }else{
  await import('./build.mjs')
- const files=[...new Set(['Felslabor.html',...common])].sort()
+ const files=[...new Set(['StoneTerrainStudio.html',...common])].sort()
  files.forEach(checkPath)
- const raw=Object.fromEntries(files.map(f=>['Felslabor/'+f,[read(f),{level:/\.(jpg|png)$/.test(f)?0:2}]]))
+ const raw=Object.fromEntries(files.map(f=>['StoneTerrainStudio/'+f,[read(f),{level:/\.(jpg|png)$/.test(f)?0:2}]]))
  const out=dest+'-'+version+'-offline.zip',pending=out+'.'+process.pid+'.building'
  write(pending,zipSync(raw),{flag:'wx'})
  renameSync(pending,out)

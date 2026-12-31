@@ -183,7 +183,7 @@ async function init(){
  render.toneMapping=T.ACESFilmicToneMapping;render.toneMappingExposure=1.02;render.shadowMap.enabled=true;render.shadowMap.type=T.PCFShadowMap
  render.setPixelRatio(Math.min(1.75,window.devicePixelRatio))
  await render.init();render.info.autoReset=false;stage.prepend(render.domElement)
- const env=await new HDRLoader().loadAsync('data:application/octet-stream;base64,'+media['forest_slope.hdr'])
+ const env=await new HDRLoader().loadAsync(media['forest_slope.hdr'])
  env.mapping=T.EquirectangularReflectionMapping;world.environment=env
  controls=new OrbitControls(eye,render.domElement);controls.minDistance=.13;controls.maxDistance=2000;controls.maxPolarAngle=Math.PI*.509
  controls.addEventListener('change',draw)

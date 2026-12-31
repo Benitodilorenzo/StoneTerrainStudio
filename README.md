@@ -1,12 +1,14 @@
-# Felslabor
+# Stone & Terrain Studio
 
-Build a thatched cottage, draw a stone wall along a slope, or carve a sea arch from a sketch. Felslabor is a local 3D editor for procedural rocks, terrain and historic structures. Save your scene as editable JSON, including object placement and brush strokes.
+Build a thatched cottage, draw a stone wall along a slope, or carve a sea arch from a sketch. Stone & Terrain Studio is a local 3D editor for procedural rocks, terrain and historic structures. Save your scene as editable JSON, including object placement and brush strokes.
 
 ![Editable site with a cottage, boulders and a well](vorschau/editor.jpg)
 
 ## Open the editor
 
-**Offline package** — Extract the ZIP and open `Felslabor.html` in Chrome. The editor embeds its materials and runs without a server or account. Keep the adjacent files for the gallery and documentation.
+**Web build** — Run `npm ci` and `npm run build:web`. Serve `dist/` over HTTPS or localhost. This version loads materials as needed. The 3D tools, example scenes and gallery are included. Scene files stay in the browser until you save them locally.
+
+**Offline package** — Extract the ZIP and open `StoneTerrainStudio.html` in Chrome. The editor embeds its materials and runs without a server or account. Keep the adjacent files for the gallery and documentation.
 
 **From source** — Use Node.js 22.14 or newer and npm in the repository root.
 
@@ -15,7 +17,7 @@ npm ci
 npm run build
 ```
 
-Open `Felslabor.html`. The status bar shows the active renderer. WebGPU is preferred. The files `index.html`, `hof.html` and `atelier.html` are build templates.
+Open `StoneTerrainStudio.html`. The status bar shows the active renderer. WebGPU is preferred. The files `index.html`, `hof.html` and `atelier.html` are build templates.
 
 ## Try a first scene
 
@@ -46,7 +48,7 @@ Coasts and cliffs enter the site as scaled objects. Ocean water appears only in 
 - [Geometry and rendering measurements](Bauplatz-Pruefung.md)
 - [Third-party notices](THIRD_PARTY.md) and [MIT license](LICENSE)
 
-Open `Studien.html` for the local gallery. Direct links into `Felslabor.html` support `#rock`, `#wall`, `#cliff`, `#ground`, `#draw` and `#hof`. Existing project identifiers, filenames and URL parameters remain compatible with earlier saves.
+Open `Studien.html` for the local gallery. Direct links into `StoneTerrainStudio.html` support `#rock`, `#wall`, `#cliff`, `#ground`, `#draw` and `#hof`. Existing project identifiers, filenames and URL parameters remain compatible with earlier saves.
 
 ## Development
 
@@ -60,4 +62,4 @@ npm run cli -- Beispiel-Landschaft.json --out Output/FirstScene
 
 Run the build before the browser test or a render with `--out`. Both use a local Chrome installation. Browser test captures go to `tmp/ui`. The generator and format tests run in Node.
 
-`npm run stage` assembles the source tree in an empty `release/Felslabor`. `npm run release` builds the offline ZIP in `release`. Both run locally. The generated viewer stays outside Git.
+`npm run stage` assembles the source tree in an empty `release/StoneTerrainStudio`. `npm run release` builds the offline ZIP in `release`. Both run locally. The generated viewer stays outside Git.

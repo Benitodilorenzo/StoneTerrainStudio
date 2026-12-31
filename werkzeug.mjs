@@ -35,7 +35,7 @@ async function renderJob(q,out,flags,base){
    check(!errors.length,errors.join(' ').slice(0,480))
   }
   const url=rock?'#test':site?'#hof':'?studie='+model.style+'#'+model.mode
-  await p.goto(new URL('Felslabor.html'+url,import.meta.url).href)
+  await p.goto(new URL('StoneTerrainStudio.html'+url,import.meta.url).href)
   await ready()
   await p.evaluate(async ({model,rock,site})=>{
    if(rock)await lab.restore(model)

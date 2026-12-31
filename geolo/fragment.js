@@ -31,7 +31,7 @@ function charts(n) {
 }
 
 const cache=new Map()
-// Local read-only access for the Felslabor decimator.
+// Local read-only access for the Stone & Terrain Studio decimator.
 export function topology(n) {
   if(!cache.has(n))cache.set(n,charts(n))
   return cache.get(n)

@@ -1,4 +1,4 @@
-# Control Felslabor with JSON
+# Control Stone & Terrain Studio with JSON
 
 [Site editor](Bauplatz.html) · [Example job](Beispiel-Hofauftrag.json) · [Resolved scene](Beispiel-Anger.json) · [Building plans](Bauplan.md) · [Mixed scene](Beispiel-Landschaft.json)
 

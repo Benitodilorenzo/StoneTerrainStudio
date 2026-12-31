@@ -6,16 +6,16 @@ export async function stoneMaps(name,materialCache){
  if(materialCache?.name===name)return materialCache
  shared??={grain:mineralGrain(),sprigs:sprigs()}
  const maps={...shared},loader=new T.TextureLoader()
- maps.lichen=await loader.loadAsync('data:image/jpeg;base64,'+media['lichen_rock-Diffuse.jpg'])
+ maps.lichen=await loader.loadAsync(media['lichen_rock-Diffuse.jpg'])
  maps.lichen.wrapS=maps.lichen.wrapT=T.RepeatWrapping;maps.lichen.anisotropy=4;maps.lichen.colorSpace=T.SRGBColorSpace
  await Promise.all(['Color','NormalGL','Displacement'].map(async channel=>{
-  const image=await loader.loadAsync('data:image/jpeg;base64,'+media['Moss001-'+channel+'.jpg'])
+  const image=await loader.loadAsync(media['Moss001-'+channel+'.jpg'])
   image.wrapS=image.wrapT=T.RepeatWrapping;image.anisotropy=6
   if(channel==='Color')image.colorSpace=T.SRGBColorSpace
   maps['nap'+channel]=image
  }))
  await Promise.all(['Diffuse','arm','nor_gl','Displacement'].map(async channel=>{
-  const image=await loader.loadAsync('data:image/jpeg;base64,'+media[name+'-'+channel+'.jpg'])
+  const image=await loader.loadAsync(media[name+'-'+channel+'.jpg'])
   image.wrapS=image.wrapT=T.RepeatWrapping;image.anisotropy=4
   if(channel==='Diffuse') image.colorSpace=T.SRGBColorSpace
   maps[channel]=image

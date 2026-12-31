@@ -35,7 +35,7 @@ async function packed(style){
  ctx.translate(0,W);ctx.scale(1,-1)
  async function read(k){
   const img=new Image()
-  img.src='data:image/jpeg;base64,'+media[id+'-'+k+'.jpg']
+  img.src=media[id+'-'+k+'.jpg']
   await img.decode()
   ctx.drawImage(img,0,0,W,W)
   return new Uint8Array(ctx.getImageData(0,0,W,W).data.buffer)

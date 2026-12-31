@@ -40,10 +40,10 @@ nav{flex-wrap:wrap}
 @media(max-width:950px),(max-height:490px){#compare,#compare.far{max-width:100%}}
 @media(max-width:610px){#choices label span{display:none}#choices label{min-width:0}#choices select{font-size:12px;padding:6px 3px}nav{width:100%;gap:0}nav button{font-size:12px;padding:7px 6px}#toggle{font-size:13px;padding:6px 8px}}
 </style></head>
-<body><div class="top"><div><small>ANDERSWELT &nbsp; / &nbsp; FELSLABOR</small><h1>Longhouse corner bond</h1></div>
+<body><div class="top"><div><small>ANDERSWELT &nbsp; / &nbsp; STONE &amp; TERRAIN STUDIO</small><h1>Longhouse corner bond</h1></div>
 <nav aria-label="View"><button data-img="Kante">Outer corner</button><button data-img="Portal">Door reveal</button><button data-img="Fern">Distant gate</button></nav>
 <button id="toggle" type="button" aria-pressed="false" aria-controls="compare"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="1"/><path d="M10 1v18M6 8l-2 2 2 2M14 8l2 2-2 2"/></svg><span>Overlay</span></button>
-<a href="Felslabor.html?studie=plan&amp;profil=langhaus&amp;cam=-5.65,1.6,4.35,-4.12,1.46,2.87#wall">Open in 3D ↗</a></div>
+<a href="StoneTerrainStudio.html?studie=plan&amp;profil=langhaus&amp;cam=-5.65,1.6,4.35,-4.12,1.46,2.87#wall">Open in 3D ↗</a></div>
 <main></main>
 <section id="compare" aria-label="Detail levels overlaid" hidden>
  <div id="choices">
@@ -76,7 +76,7 @@ function cut(){
 function update(){
  const root='bilder/Eckstufen/'+current
  const camera=cameras[current]
- document.querySelector('.top a').href='Felslabor.html?studie=plan&profil=langhaus&cam='+camera.join(',')+'#wall'
+ document.querySelector('.top a').href='StoneTerrainStudio.html?studie=plan&profil=langhaus&cam='+camera.join(',')+'#wall'
  for(const el of views)el.setAttribute('aria-pressed',el.dataset.img===current)
  toggle.setAttribute('aria-pressed',String(split))
  toggle.querySelector('span').textContent=split?'Four levels':'Overlay'

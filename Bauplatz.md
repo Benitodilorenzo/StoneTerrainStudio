@@ -2,7 +2,7 @@
 
 [Open the mill yard](Bauplatz.html) · [Thatched cottage](Reethof.html) · [Ruins](Ruine.html) · [Compare studies](Werkstattvergleich.html) · [API](Agenten.md)
 
-Open `Felslabor.html` from the extracted download or [build it locally](README.md). Reedbank opens with a cottage, a wall, a well and two rocks. Select any object to see its settings. Click the project name to switch examples. Use **Clear** to start over and **Undo** to restore the previous scene.
+Open `StoneTerrainStudio.html` from the extracted download or [build it locally](README.md). Reedbank opens with a cottage, a wall, a well and two rocks. Select any object to see its settings. Click the project name to switch examples. Use **Clear** to start over and **Undo** to restore the previous scene.
 
 ![Mill yard with a selected timber house](bilder/Bauplatz/Hof.jpg)
 
